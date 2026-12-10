@@ -117,7 +117,7 @@ class Records(Filtered):
     limit: int = Field(default=10, ge=1, le=MAX_RECORDS)
 
 
-Query = Annotated[
+Query: Any = Annotated[
     Overview
     | Aggregate
     | Trend
@@ -130,7 +130,7 @@ Query = Annotated[
     | Records,
     Field(discriminator="op"),
 ]
-QUERY: TypeAdapter[Any] = TypeAdapter(Query)  # type: ignore[arg-type]
+QUERY: TypeAdapter[Any] = TypeAdapter(Query)
 OPERATIONS = (
     "overview", "aggregate", "trend", "describe", "missing", "duplicates", "outliers", "correlation",
     "distribution", "records",
