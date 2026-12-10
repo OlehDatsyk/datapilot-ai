@@ -1,0 +1,91 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datapilot-ai"
+version = "1.0.0"
+description = "DataPilot AI - AI-assisted data analytics platform (FastAPI backend)"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.32,<1",
+  "pydantic>=2.9,<3",
+  "pydantic-settings>=2.6,<3",
+  "email-validator>=2.2,<3",
+  "python-multipart>=0.0.18",
+  "sqlalchemy>=2.0.36,<2.1",
+  "alembic>=1.14,<2",
+  "psycopg[binary]>=3.2,<4",
+  "pyjwt>=2.10,<3",
+  "argon2-cffi>=23.1,<26",
+  "httpx>=0.28,<1",
+  "anthropic>=1,<3",
+  "tzdata>=2024.2",
+  # Data processing: streaming Parquet engine, streaming XLSX/JSON readers, constant-memory XLSX writer.
+  "polars>=1.30,<2",
+  "openpyxl>=3.1.5,<4",
+  "defusedxml>=0.7.1",
+  "ijson>=3.3,<4",
+  "xlsxwriter>=3.2,<4",
+  "reportlab>=4.2,<5",
+]
+
+[project.optional-dependencies]
+s3 = ["boto3>=1.35"]
+dev = [
+  "pytest>=8.3,<10",
+  "mypy>=1.13,<2",
+  "ruff>=0.14,<1",
+  "bandit>=1.8,<2",
+  "pip-audit>=2.7,<3",
+  "pypdf>=5,<7",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+app = ["samples/*", "assets/**/*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "RUF"]
+ignore = [
+  "E501",   # long message strings; code is wrapped by ruff format
+  "S101",   # assert (tests, invariants)
+  "B008",   # FastAPI Depends() in defaults
+  "RUF001", "RUF002", "RUF003",  # typographic characters in messages are intentional
+  "RUF012",
+  "SIM102",
+  "SIM108",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]
+known-third-party = ["alembic"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S105", "S106", "S108", "E501", "RUF001", "S311"]
+"alembic/**" = ["E501"]
+"scripts/**" = ["S105", "S106", "S310", "S311"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+warn_unused_ignores = true
+check_untyped_defs = true
+plugins = ["pydantic.mypy"]
+exclude = ["alembic/"]
+
+[tool.bandit]
+exclude_dirs = ["tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning:starlette.*", "ignore:Using `httpx` with:DeprecationWarning"]

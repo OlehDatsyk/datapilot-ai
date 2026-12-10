@@ -1,0 +1,1477 @@
+order_id,order_date,region,channel,category,product,quantity,unit_price,discount_percent,revenue,rating
+ORD-10001,2025-01-01,South,Online,Sports,Water bottle,1,14.9,0,14.9,5
+ORD-10002,2025-01-01,West,Online,Electronics,Smart plug,2,19.9,0,39.8,
+ORD-10003,2025-01-01,West,Online,Books,Cookbook,1,24.0,0,24.0,4
+ORD-10004,2025-01-01,West,Store,Home,Cotton towel,1,12.5,0,12.5,4
+ORD-10005,2025-01-02,East,Online,Electronics,Webcam,3,58.0,0,174.0,3
+ORD-10006,2025-01-02,East,Store,Books,Cookbook,2,24.0,10,43.2,3
+ORD-10006,2025-01-02,East,Store,Books,Cookbook,2,24.0,10,43.2,3
+ORD-10007,2025-01-02,East,Store,Books,Travel guide,2,17.5,10,31.5,5
+ORD-10008,2025-01-03,South,Store,Books,Cookbook,3,24.0,0,72.0,5
+ORD-10009,2025-01-03,East,Online,Electronics,Smart plug,5,19.9,15,84.58,4
+ORD-10010,2025-01-04,West,Online,Books,Notebook set,1,8.9,0,8.9,4
+ORD-10011,2025-01-04,West,Phone,Electronics,Desk lamp,2,34.5,20,55.2,4
+ORD-10012,2025-01-04,North,Online,Books,Cookbook,2,24.0,0,48.0,5
+ORD-10013,2025-01-04,North,Store,Sports,Yoga mat,1,25.0,10,22.5,5
+ORD-10014,2025-01-05,West,Store,Home,Wall clock,1,27.4,0,27.4,4
+ORD-10015,2025-01-05,South,Online,Electronics,Smart plug,1,19.9,5,18.9,5
+ORD-10016,2025-01-05,East,Store,Electronics,Wireless headphones,1,79.0,10,71.1,5
+ORD-10017,2025-01-06,North,Store,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-10018,2025-01-06,East,Phone,Electronics,Wireless headphones,3,79.0,0,237.0,3
+ORD-10019,2025-01-06,West,Online,Home,Cotton towel,4,12.5,0,50.0,4
+ORD-10020,2025-01-07,West,Online,Books,Cookbook,5,24.0,0,120.0,5
+ORD-10021,2025-01-07,North,Store,Electronics,Wireless headphones,1,79.0,10,71.1,5
+ORD-10022,2025-01-08,East,Online,Sports,Jump rope,3,11.0,0,33.0,5
+ORD-10023,2025-01-08,West,Online,Sports,Jump rope,2,11.0,15,18.7,5
+ORD-10024,2025-01-08,East,Online,Electronics,Wireless headphones,5,79.0,0,395.0,5
+ORD-10025,2025-01-08,South,Store,Home,Ceramic mug,3,9.8,10,26.46,3
+ORD-10026,2025-01-08,South,Online,Electronics,Smart plug,2,19.9,0,39.8,5
+ORD-10027,2025-01-09,West,Online,Home,Cotton towel,2,12.5,0,25.0,5
+ORD-10028,2025-01-09,South,Online,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-10029,2025-01-09,South,Store,Home,Throw pillow,1,21.0,10,18.9,3
+ORD-10030,2025-01-09,North,Store,Home,Throw pillow,1,21.0,0,21.0,5
+ORD-10031,2025-01-10,East,Store,Sports,Jump rope,1,11.0,0,11.0,2
+ORD-10032,2025-01-10,North,Store,Home,Wall clock,1,27.4,10,24.66,5
+ORD-10033,2025-01-10,East,Online,Books,Travel guide,4,17.5,0,70.0,5
+ORD-10034,2025-01-11,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-10035,2025-01-11,South,Online,Home,Wall clock,1,27.4,0,27.4,5
+ORD-10036,2025-01-11,South,Store,Books,Notebook set,2,8.9,0,17.8,3
+ORD-10037,2025-01-11,West,Store,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-10038,2025-01-11,South,Online,Electronics,Wireless headphones,5,79.0,5,375.25,4
+ORD-10039,2025-01-12,North,Online,Books,Cookbook,3,24.0,5,68.4,2
+ORD-10040,2025-01-12,East,Online,Home,Throw pillow,1,21.0,10,18.9,5
+ORD-10041,2025-01-12,South,Store,Books,Cookbook,1,24.0,0,24.0,5
+ORD-10042,2025-01-12,North,Store,Sports,Running belt,4,18.5,0,74.0,5
+ORD-10043,2025-01-12,East,Online,Home,Cotton towel,1,12.5,0,12.5,4
+ORD-10044,2025-01-13,North,Store,Books,Travel guide,1,17.5,5,16.62,5
+ORD-10045,2025-01-13,,Online,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-10046,2025-01-13,East,Store,Electronics,Webcam,4,58.0,0,232.0,5
+ORD-10047,2025-01-13,North,Store,Electronics,Smart plug,3,19.9,0,59.7,4
+ORD-10048,2025-01-13,West,Online,Electronics,Webcam,4,58.0,5,220.4,5
+ORD-10049,2025-01-14,North,Phone,Books,Travel guide,1,17.5,20,14.0,5
+ORD-10050,2025-01-14,West,Online,Electronics,Smart plug,1,19.9,15,16.91,5
+ORD-10051,2025-01-15,East,Store,Electronics,Webcam,1,58.0,15,49.3,4
+ORD-10051,2025-01-15,East,Store,Electronics,Webcam,1,58.0,15,49.3,4
+ORD-10052,2025-01-15,North,Online,Electronics,Wireless headphones,1,79.0,5,75.05,5
+ORD-10053,2025-01-16,East,Store,Home,Throw pillow,5,21.0,0,105.0,4
+ORD-10054,2025-01-16,West,Store,Home,Wall clock,1,27.4,0,27.4,4
+ORD-10055,2025-01-16,West,Online,Sports,Running belt,1,18.5,10,16.65,4
+ORD-10056,2025-01-17,North,Online,Home,Wall clock,1,27.4,15,23.29,4
+ORD-10057,2025-01-17,North,Online,Electronics,Smart plug,3,19.9,0,59.7,4
+ORD-10058,2025-01-18,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,1
+ORD-10059,2025-01-18,North,Online,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10060,2025-01-18,North,Phone,Electronics,Wireless headphones,1,79.0,15,67.15,3
+ORD-10061,2025-01-18,South,Phone,Home,Throw pillow,1,21.0,0,21.0,4
+ORD-10062,2025-01-19,East,Online,Books,Travel guide,1,17.5,10,15.75,3
+ORD-10063,2025-01-19,,Store,Electronics,Webcam,3,58.0,0,174.0,5
+ORD-10064,2025-01-20,East,Online,Sports,Running belt,3,18.5,0,55.5,5
+ORD-10065,2025-01-20,East,Online,Electronics,Desk lamp,3,34.5,0,103.5,4
+ORD-10066,2025-01-21,East,Phone,Home,Ceramic mug,3,9.8,0,29.4,5
+ORD-10066,2025-01-21,East,Phone,Home,Ceramic mug,3,9.8,0,29.4,5
+ORD-10067,2025-01-21,North,Store,Sports,Water bottle,2,14.9,0,29.8,5
+ORD-10068,2025-01-22,East,Online,Home,Wall clock,3,27.4,0,82.2,4
+ORD-10069,2025-01-22,North,Store,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-10070,2025-01-22,North,Online,Books,Travel guide,2,17.5,0,35.0,4
+ORD-10071,2025-01-22,North,Store,Books,Travel guide,2,17.5,0,35.0,3
+ORD-10072,2025-01-23,South,Store,Electronics,Smart plug,2,19.9,10,35.82,3
+ORD-10073,2025-01-23,East,Online,Electronics,Desk lamp,1,34.5,5,32.77,2
+ORD-10074,2025-01-23,North,Phone,Electronics,Wireless headphones,3,79.0,0,237.0,3
+ORD-10075,2025-01-23,North,Online,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-10076,2025-01-24,North,Store,Electronics,Smart plug,4,19.9,20,63.68,4
+ORD-10077,2025-01-24,South,Store,Books,Travel guide,2,17.5,10,31.5,4
+ORD-10078,2025-01-24,North,Online,Sports,Running belt,1,18.5,0,18.5,4
+ORD-10079,2025-01-25,South,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10080,2025-01-25,East,Online,Electronics,Wireless headphones,1,79.0,10,71.1,2
+ORD-10081,2025-01-25,West,Store,Electronics,Wireless headphones,2,79.0,0,158.0,4
+ORD-10082,2025-01-26,East,Phone,Sports,Water bottle,3,14.9,10,40.23,4
+ORD-10083,2025-01-26,South,Online,Electronics,Smart plug,2,19.9,0,39.8,4
+ORD-10084,2025-01-26,South,Online,Books,Notebook set,1,8.9,5,8.46,5
+ORD-10085,2025-01-26,East,Online,Electronics,Wireless headphones,1,79.0,0,79.0,3
+ORD-10086,2025-01-26,West,Online,Electronics,Webcam,1,58.0,0,58.0,
+ORD-10087,2025-01-27,South,Store,Books,Cookbook,2,24.0,5,45.6,1
+ORD-10088,2025-01-27,South,Online,Electronics,Webcam,4,58.0,0,232.0,5
+ORD-10089,2025-01-27,South,Phone,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-10090,2025-01-28,South,Store,Electronics,Desk lamp,2,34.5,10,62.1,3
+ORD-10091,2025-01-28,North,Online,Electronics,Smart plug,1,19.9,0,19.9,3
+ORD-10092,2025-01-29,North,Online,Sports,Yoga mat,1,25.0,0,25.0,3
+ORD-10093,2025-01-29,North,Online,Sports,Jump rope,3,11.0,0,33.0,4
+ORD-10094,2025-01-30,North,Online,Home,Wall clock,1,27.4,10,24.66,3
+ORD-10095,2025-01-30,North,Phone,Home,Throw pillow,2,21.0,0,42.0,3
+ORD-10096,2025-01-30,South,Phone,Electronics,Smart plug,4,19.9,10,71.64,5
+ORD-10097,2025-01-30,East,Online,Sports,Jump rope,4,11.0,15,37.4,3
+ORD-10098,2025-01-30,East,Online,Home,Ceramic mug,2,9.8,0,19.6,4
+ORD-10099,2025-01-31,North,Online,Home,Wall clock,5,27.4,0,137.0,2
+ORD-10100,2025-01-31,South,Online,Home,Ceramic mug,1,9.8,5,9.31,2
+ORD-10101,2025-01-31,North,Store,Electronics,Smart plug,5,19.9,0,99.5,4
+ORD-10102,2025-02-01,West,Online,Electronics,Wireless headphones,2,79.0,15,134.3,5
+ORD-10103,2025-02-01,South,Store,Electronics,Desk lamp,1,34.5,10,31.05,5
+ORD-10104,2025-02-01,East,Store,Books,Cookbook,1,24.0,0,24.0,2
+ORD-10105,2025-02-01,West,Online,Sports,Water bottle,5,14.9,10,67.05,5
+ORD-10106,2025-02-02,West,Store,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-10107,2025-02-02,South,Online,Sports,Running belt,3,18.5,15,47.17,5
+ORD-10107,2025-02-02,South,Online,Sports,Running belt,3,18.5,15,47.17,5
+ORD-10108,2025-02-02,West,Phone,Electronics,Desk lamp,4,34.5,0,138.0,4
+ORD-10109,2025-02-03,East,Store,Sports,Yoga mat,2,25.0,15,42.5,5
+ORD-10110,2025-02-03,North,Online,Electronics,Smart plug,2,19.9,15,33.83,5
+ORD-10111,2025-02-03,North,Online,Home,Ceramic mug,2,9.8,10,17.64,4
+ORD-10112,2025-02-04,North,N/A,Home,Throw pillow,1,21.0,0,21.0,4
+ORD-10113,2025-02-04,East,Store,Electronics,Smart plug,1,19.9,5,18.9,1
+ORD-10114,2025-02-04,East,Phone,Sports,Water bottle,2,14.9,10,26.82,5
+ORD-10115,2025-02-05,South,Online,Home,Ceramic mug,1,9.8,0,9.8,5
+ORD-10116,2025-02-05,East,Online,Home,Ceramic mug,1,9.8,0,9.8,5
+ORD-10117,2025-02-05,East,Store,Home,Cotton towel,1,12.5,0,12.5,4
+ORD-10118,2025-02-05,South,Online,Books,Notebook set,1,8.9,10,8.01,4
+ORD-10119,2025-02-06,South,Online,Sports,Water bottle,2,14.9,0,29.8,4
+ORD-10120,2025-02-06,East,Online,Electronics,Desk lamp,4,34.5,10,124.2,5
+ORD-10121,2025-02-06,North,Store,Electronics,Desk lamp,5,34.5,0,172.5,5
+ORD-10122,2025-02-06,East,Online,Electronics,Webcam,2,58.0,20,92.8,5
+ORD-10123,2025-02-07,North,Online,Books,Notebook set,4,8.9,0,35.6,5
+ORD-10124,2025-02-07,North,Store,Books,Cookbook,1,24.0,0,24.0,4
+ORD-10125,2025-02-07,South,Phone,Electronics,Webcam,1,58.0,10,52.2,2
+ORD-10126,2025-02-07,North,Phone,Electronics,Wireless headphones,3,79.0,0,237.0,4
+ORD-10127,2025-02-08,North,Online,Electronics,Webcam,2,58.0,0,116.0,5
+ORD-10128,2025-02-08,North,Online,Books,Notebook set,2,8.9,0,17.8,5
+ORD-10129,2025-02-09,North,Online,Electronics,Wireless headphones,2,79.0,15,134.3,
+ORD-10130,2025-02-09,West,Online,Electronics,Webcam,2,58.0,0,116.0,5
+ORD-10131,2025-02-09,North,Online,Books,Notebook set,1,8.9,10,8.01,2
+ORD-10132,2025-02-10,North,Online,Books,Cookbook,1,24.0,10,21.6,5
+ORD-10133,2025-02-10,South,Online,Electronics,Webcam,3,58.0,0,174.0,5
+ORD-10134,2025-02-11,South,Store,Home,Throw pillow,1,21.0,15,17.85,4
+ORD-10135,2025-02-11,North,Store,Electronics,Desk lamp,1,34.5,10,31.05,3
+ORD-10136,2025-02-11,North,Online,Home,Cotton towel,2,12.5,0,25.0,5
+ORD-10137,2025-02-11,East,Phone,Electronics,Smart plug,1,19.9,0,19.9,5
+ORD-10138,2025-02-11,North,Online,Home,Wall clock,1,27.4,20,21.92,4
+ORD-10139,2025-02-12,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,3
+ORD-10140,2025-02-12,North,Online,Home,Cotton towel,1,12.5,0,12.5,4
+ORD-10141,2025-02-12,North,Online,Books,Notebook set,3,8.9,0,26.7,3
+ORD-10142,2025-02-12,South,Store,Electronics,Webcam,2,58.0,0,116.0,3
+ORD-10143,2025-02-13,North,Online,Home,Throw pillow,3,21.0,10,56.7,4
+ORD-10144,2025-02-13,East,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10145,2025-02-13,East,Online,Electronics,Desk lamp,1,34.5,15,29.32,5
+ORD-10146,2025-02-14,North,Store,Books,Travel guide,4,17.5,10,63.0,5
+ORD-10147,2025-02-14,East,Store,Home,Throw pillow,3,21.0,0,63.0,4
+ORD-10148,2025-02-14,North,Phone,Electronics,Smart plug,1,19.9,0,19.9,5
+ORD-10149,2025-02-15,South,Store,Home,Ceramic mug,2,9.8,0,19.6,5
+ORD-10150,2025-02-15,North,Online,Books,Cookbook,1,24.0,0,24.0,4
+ORD-10151,2025-02-15,East,Store,Electronics,Wireless headphones,2,79.0,5,150.1,5
+ORD-10152,2025-02-15,East,Store,Sports,Jump rope,3,11.0,0,33.0,3
+ORD-10153,2025-02-16,North,Store,Electronics,Smart plug,2,19.9,5,37.81,2
+ORD-10154,2025-02-16,South,Store,Home,Wall clock,1,27.4,10,24.66,5
+ORD-10155,2025-02-17,North,Store,Electronics,Webcam,2,58.0,20,92.8,4
+ORD-10156,2025-02-17,South,Store,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10157,2025-02-17,South,Online,Home,Throw pillow,1,21.0,0,21.0,5
+ORD-10158,2025-02-18,East,Phone,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-10159,2025-02-18,South,Store,Sports,Running belt,3,18.5,0,55.5,3
+ORD-10160,2025-02-19,South,Online,Electronics,Webcam,1,58.0,15,49.3,4
+ORD-10161,2025-02-19,South,Store,Electronics,Smart plug,1,19.9,0,19.9,
+ORD-10162,2025-02-19,South,Online,Books,Notebook set,2,8.9,0,17.8,4
+ORD-10163,2025-02-20,South,Online,Home,Wall clock,1,27.4,0,27.4,5
+ORD-10164,2025-02-20,North,Online,Sports,Running belt,1,18.5,0,18.5,3
+ORD-10165,2025-02-20,East,Phone,Books,Travel guide,2,17.5,15,29.75,5
+ORD-10166,2025-02-21,North,Online,Sports,Water bottle,1,14.9,20,11.92,4
+ORD-10167,2025-02-21,North,Online,Books,Travel guide,1,17.5,10,15.75,4
+ORD-10168,2025-02-21,East,Online,Electronics,Desk lamp,2,34.5,0,69.0,4
+ORD-10169,2025-02-23,North,Phone,Electronics,Webcam,1,58.0,0,58.0,2
+ORD-10170,2025-02-23,West,Online,Home,Cotton towel,1,12.5,5,11.88,4
+ORD-10171,2025-02-23,South,Online,Sports,Water bottle,1,14.9,5,14.15,3
+ORD-10172,2025-02-23,East,Store,Electronics,Desk lamp,1,34.5,0,34.5,3
+ORD-10173,2025-02-24,North,Store,Books,Notebook set,4,8.9,0,35.6,5
+ORD-10174,2025-02-24,East,Store,Home,Wall clock,1,27.4,5,26.03,5
+ORD-10175,2025-02-24,South,Online,Sports,Water bottle,1,14.9,20,11.92,4
+ORD-10176,2025-02-25,West,Online,Electronics,Wireless headphones,1,79.0,5,75.05,4
+ORD-10177,2025-02-25,North,Online,Electronics,Desk lamp,1,34.5,15,29.32,4
+ORD-10178,2025-02-26,South,Online,Electronics,Smart plug,2,19.9,0,39.8,4
+ORD-10179,2025-02-26,East,Online,Home,Cotton towel,1,12.5,20,10.0,1
+ORD-10180,2025-02-26,South,Online,Sports,Running belt,1,18.5,10,16.65,4
+ORD-10181,2025-02-26,South,Online,Home,Cotton towel,1,12.5,0,12.5,
+ORD-10182,2025-02-27,South,Online,Sports,Running belt,4,18.5,0,74.0,4
+ORD-10183,2025-02-27,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-10184,2025-02-27,West,Phone,Home,Ceramic mug,2,9.8,0,19.6,4
+ORD-10185,2025-02-28,South,Online,Electronics,Webcam,1,58.0,10,52.2,5
+ORD-10186,2025-02-28,West,Phone,Home,Cotton towel,1,12.5,10,11.25,4
+ORD-10187,2025-03-01,East,Store,Sports,Water bottle,1,14.9,10,13.41,5
+ORD-10188,2025-03-01,North,Online,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-10189,2025-03-01,East,Online,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-10190,2025-03-01,East,Online,Home,Wall clock,1,27.4,10,24.66,4
+ORD-10191,2025-03-02,South,Store,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-10192,2025-03-02,North,Online,Sports,Running belt,3,18.5,0,55.5,
+ORD-10193,2025-03-02,East,Online,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-10194,2025-03-03,North,Store,Home,Throw pillow,2,21.0,5,39.9,5
+ORD-10195,2025-03-03,North,Phone,Home,Ceramic mug,1,9.8,20,7.84,5
+ORD-10196,2025-03-04,West,Online,Electronics,Desk lamp,1,34.5,15,29.32,4
+ORD-10197,2025-03-04,South,Online,Home,Ceramic mug,2,9.8,0,19.6,4
+ORD-10198,2025-03-04,North,Online,Books,Cookbook,4,24.0,0,96.0,3
+ORD-10199,2025-03-05,South,Store,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-10200,2025-03-05,West,Online,Books,Cookbook,5,24.0,15,102.0,
+ORD-10201,2025-03-05,South,Online,Sports,Yoga mat,1,25.0,15,21.25,4
+ORD-10202,2025-03-05,North,Online,Books,Cookbook,1,24.0,15,20.4,4
+ORD-10203,2025-03-06,East,Store,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-10204,2025-03-06,South,Store,Books,Cookbook,3,24.0,0,72.0,4
+ORD-10205,2025-03-06,South,Online,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-10206,2025-03-07,South,Phone,Books,Travel guide,1,17.5,5,16.62,5
+ORD-10207,2025-03-07,West,Online,Electronics,Wireless headphones,3,79.0,0,237.0,3
+ORD-10208,2025-03-07,South,Phone,Electronics,Desk lamp,1,34.5,10,31.05,5
+ORD-10209,2025-03-08,East,Store,Sports,Running belt,1,18.5,10,16.65,5
+ORD-10210,2025-03-08,East,Phone,Sports,Water bottle,4,14.9,0,59.6,4
+ORD-10211,2025-03-08,East,Online,Electronics,Webcam,2,58.0,0,116.0,4
+ORD-10212,2025-03-09,North,Store,Electronics,Desk lamp,1,34.5,10,31.05,4
+ORD-10213,2025-03-09,South,Online,Home,Wall clock,1,27.4,15,23.29,2
+ORD-10214,2025-03-09,North,Phone,Home,Wall clock,1,27.4,0,27.4,4
+ORD-10215,2025-03-10,South,Online,Sports,Yoga mat,1,25.0,0,25.0,1
+ORD-10216,2025-03-10,North,Online,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-10217,2025-03-10,North,Online,Home,Throw pillow,1,21.0,0,21.0,2
+ORD-10218,2025-03-10,East,Online,Electronics,Wireless headphones,2,79.0,0,158.0,2
+ORD-10219,2025-03-11,North,Store,Books,Cookbook,1,24.0,15,20.4,5
+ORD-10220,2025-03-11,North,Online,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10221,2025-03-11,West,Store,Books,Cookbook,1,24.0,10,21.6,5
+ORD-10222,2025-03-12,North,Online,Sports,Water bottle,4,14.9,0,59.6,3
+ORD-10223,2025-03-12,West,Online,Electronics,Desk lamp,1,34.5,20,27.6,3
+ORD-10224,2025-03-13,South,Online,Sports,Jump rope,1,11.0,0,11.0,5
+ORD-10225,2025-03-13,South,Store,Electronics,Webcam,1,58.0,20,46.4,5
+ORD-10226,2025-03-13,North,Online,Home,Cotton towel,4,12.5,5,47.5,3
+ORD-10227,2025-03-13,South,Online,Books,Notebook set,1,8.9,5,8.46,3
+ORD-10228,2025-03-14,West,Online,Home,Cotton towel,1,12.5,0,12.5,
+ORD-10229,2025-03-14,East,Online,Sports,Jump rope,1,11.0,0,11.0,4
+ORD-10230,2025-03-14,West,Online,Electronics,Smart plug,3,19.9,0,59.7,4
+ORD-10231,2025-03-14,West,Online,Sports,Jump rope,1,11.0,10,9.9,3
+ORD-10232,2025-03-14,South,Store,Books,Notebook set,2,8.9,10,16.02,3
+ORD-10233,2025-03-15,East,Online,Sports,Yoga mat,1,25.0,0,25.0,3
+ORD-10234,2025-03-15,West,Phone,Electronics,Webcam,2,58.0,0,116.0,4
+ORD-10235,2025-03-15,North,Phone,Sports,Water bottle,3,14.9,0,44.7,4
+ORD-10236,2025-03-15,South,Store,Sports,Yoga mat,1,25.0,0,25.0,4
+ORD-10237,2025-03-15,West,Store,Sports,Jump rope,1,11.0,0,11.0,4
+ORD-10238,2025-03-16,East,Online,Electronics,Wireless headphones,5,79.0,0,395.0,4
+ORD-10239,2025-03-16,East,Online,Sports,Yoga mat,1,25.0,0,25.0,5
+ORD-10240,2025-03-16,East,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-10241,2025-03-16,North,Store,Electronics,Desk lamp,1,34.5,10,31.05,3
+ORD-10242,2025-03-16,East,Online,Sports,Jump rope,5,11.0,0,55.0,4
+ORD-10243,2025-03-16,North,Store,Electronics,Wireless headphones,1,79.0,5,75.05,1
+ORD-10244,2025-03-17,South,Online,Electronics,Smart plug,3,19.9,0,59.7,4
+ORD-10245,2025-03-17,South,Online,Sports,Water bottle,1,14.9,0,14.9,5
+ORD-10246,2025-03-18,North,Online,Sports,Yoga mat,1,25.0,0,25.0,2
+ORD-10247,2025-03-18,North,Store,Home,Wall clock,1,27.4,15,23.29,
+ORD-10248,2025-03-18,East,Online,Electronics,Desk lamp,2,34.5,0,69.0,3
+ORD-10249,2025-03-18,,Store,Electronics,Webcam,1,58.0,20,46.4,4
+ORD-10250,2025-03-19,South,Store,Books,Notebook set,3,8.9,0,26.7,4
+ORD-10251,2025-03-19,North,Online,Home,Ceramic mug,2,9.8,0,19.6,4
+ORD-10252,2025-03-19,South,Phone,Electronics,Desk lamp,2,34.5,0,69.0,4
+ORD-10253,2025-03-19,West,Online,Electronics,Webcam,5,58.0,0,290.0,5
+ORD-10254,2025-03-20,North,Phone,Books,Travel guide,2,17.5,15,29.75,2
+ORD-10255,2025-03-20,West,Online,Home,Cotton towel,1,12.5,0,12.5,4
+ORD-10256,2025-03-20,north ,Phone,Electronics,Desk lamp,5,34.5,10,155.25,3
+ORD-10257,2025-03-21,West,Online,Sports,Jump rope,2,11.0,5,20.9,4
+ORD-10258,2025-03-21,North,Online,Sports,Jump rope,1,11.0,0,11.0,3
+ORD-10259,2025-03-21,East,Store,Electronics,Smart plug,1,19.9,5,18.9,4
+ORD-10260,2025-03-21,North,Online,Electronics,Wireless headphones,1,79.0,10,71.1,5
+ORD-10261,2025-03-21,North,Store,Electronics,Wireless headphones,1,79.0,10,71.1,4
+ORD-10262,2025-03-22,East,Phone,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-10263,2025-03-22,West,Phone,Home,Wall clock,4,27.4,0,109.6,5
+ORD-10264,2025-03-22,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-10265,2025-03-22,East,Online,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10266,2025-03-23,South,Online,Electronics,Smart plug,2,19.9,0,39.8,5
+ORD-10267,2025-03-23,North,Online,Sports,Yoga mat,1,25.0,0,25.0,4
+ORD-10268,2025-03-23,North,Online,Home,Wall clock,1,27.4,15,23.29,5
+ORD-10269,2025-03-23,North,Online,Sports,Yoga mat,1,25.0,10,22.5,5
+ORD-10270,2025-03-24,North,Store,Books,Travel guide,3,17.5,0,52.5,5
+ORD-10271,2025-03-24,South,Store,Sports,Water bottle,2,14.9,10,26.82,2
+ORD-10272,2025-03-24,East,Store,Books,Travel guide,1,17.5,5,16.62,5
+ORD-10273,2025-03-24,North,Store,Books,Travel guide,1,17.5,5,16.62,4
+ORD-10274,2025-03-24,north ,Online,Sports,Water bottle,2,14.9,15,25.33,2
+ORD-10275,2025-03-24,North,Online,Home,Wall clock,5,27.4,10,123.3,4
+ORD-10276,2025-03-25,East,Store,Home,Ceramic mug,2,9.8,0,19.6,4
+ORD-10277,2025-03-25,South,Online,Home,Throw pillow,1,21.0,0,21.0,4
+ORD-10278,2025-03-25,South,Store,Electronics,Wireless headphones,2,79.0,0,158.0,3
+ORD-10279,2025-03-26,South,Online,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10280,2025-03-26,West,Online,Electronics,Desk lamp,1,34.5,20,27.6,2
+ORD-10281,2025-03-26,South,Phone,Electronics,Wireless headphones,3,79.0,15,201.45,4
+ORD-10282,2025-03-26,North,Online,Sports,Jump rope,3,11.0,5,31.35,4
+ORD-10283,2025-03-27,South,Online,Books,Travel guide,1,17.5,0,17.5,2
+ORD-10284,2025-03-27,North,Online,Sports,Running belt,3,18.5,0,55.5,3
+ORD-10285,2025-03-27,South,Phone,Books,Cookbook,2,24.0,0,48.0,5
+ORD-10286,2025-03-28,West,Online,Books,Notebook set,1,8.9,0,8.9,5
+ORD-10287,2025-03-28,East,Online,Home,Cotton towel,3,12.5,10,33.75,4
+ORD-10288,2025-03-28,West,Online,Electronics,Wireless headphones,1,79.0,10,71.1,5
+ORD-10289,2025-03-28,South,Online,Electronics,Webcam,1,58.0,5,55.1,4
+ORD-10290,2025-03-29,East,Online,Home,Wall clock,1,27.4,0,27.4,2
+ORD-10291,2025-03-29,South,Online,Electronics,Wireless headphones,4,79.0,10,284.4,4
+ORD-10292,2025-03-30,East,Store,Books,Cookbook,1,24.0,0,24.0,4
+ORD-10293,2025-03-30,North,Online,Home,Throw pillow,1,21.0,0,21.0,4
+ORD-10294,2025-03-30,West,Online,Books,Notebook set,2,8.9,0,17.8,5
+ORD-10295,2025-03-30,North,Online,Books,Cookbook,4,24.0,0,96.0,4
+ORD-10296,2025-03-30,West,Online,Books,Travel guide,1,17.5,0,17.5,4
+ORD-10297,2025-03-31,South,Online,Books,Travel guide,2,17.5,5,33.25,3
+ORD-10298,2025-03-31,South,Online,Sports,Water bottle,3,14.9,0,44.7,5
+ORD-10299,2025-03-31,North,Phone,Books,Travel guide,2,17.5,10,31.5,3
+ORD-10300,2025-03-31,North,Store,Electronics,Webcam,1,58.0,0,58.0,3
+ORD-10301,2025-04-01,North,Phone,Home,Cotton towel,1,12.5,0,12.5,4
+ORD-10302,2025-04-01,East,Store,Home,Cotton towel,2,12.5,5,23.75,5
+ORD-10303,2025-04-01,West,Online,Books,Cookbook,105,24.0,15,2142.0,3
+ORD-10304,2025-04-01,North,Online,Home,Cotton towel,1,12.5,0,12.5,4
+ORD-10305,2025-04-01,North,Online,Electronics,Webcam,1,58.0,20,46.4,4
+ORD-10306,2025-04-02,North,Online,Electronics,Desk lamp,1,34.5,0,34.5,3
+ORD-10307,2025-04-03,North,Phone,Sports,Yoga mat,2,25.0,10,45.0,5
+ORD-10308,2025-04-03,South,Store,Electronics,Wireless headphones,1,79.0,0,79.0,2
+ORD-10309,2025-04-03,North,Online,Electronics,Desk lamp,2,34.5,0,69.0,5
+ORD-10310,2025-04-05,East,Online,Home,Ceramic mug,5,9.8,20,39.2,5
+ORD-10311,2025-04-05,West,Store,Books,Travel guide,2,17.5,0,35.0,4
+ORD-10312,2025-04-05,South,Online,Sports,Yoga mat,1,25.0,0,25.0,5
+ORD-10313,2025-04-05,East,Online,Home,Throw pillow,1,21.0,5,19.95,4
+ORD-10314,2025-04-06,East,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-10315,2025-04-06,North,Online,Electronics,Webcam,1,58.0,5,55.1,2
+ORD-10316,2025-04-06,South,Online,Home,Throw pillow,1,21.0,0,21.0,5
+ORD-10317,2025-04-06,East,Store,Books,Cookbook,1,24.0,0,24.0,4
+ORD-10318,2025-04-06,East,Online,Home,Throw pillow,5,21.0,5,99.75,1
+ORD-10319,2025-04-07,North,Online,Home,Throw pillow,1,21.0,15,17.85,4
+ORD-10320,2025-04-07,North,Online,Books,Cookbook,1,24.0,0,24.0,3
+ORD-10321,2025-04-07,South,Online,Books,Notebook set,1,8.9,0,8.9,3
+ORD-10322,2025-04-07,East,Online,Home,Throw pillow,1,21.0,0,21.0,
+ORD-10323,2025-04-07,East,Phone,Electronics,Wireless headphones,2,79.0,0,158.0,4
+ORD-10324,2025-04-08,East,Online,Books,Notebook set,2,8.9,0,17.8,4
+ORD-10325,2025-04-08,North,Online,Electronics,Webcam,1,58.0,0,58.0,2
+ORD-10326,2025-04-08,North,Online,Home,Throw pillow,1,21.0,5,19.95,4
+ORD-10327,2025-04-08,South,Store,Books,Travel guide,1,17.5,5,16.62,4
+ORD-10328,2025-04-09,East,Online,Home,Wall clock,2,27.4,10,49.32,4
+ORD-10329,2025-04-09,North,Store,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10330,2025-04-09,South,Online,Sports,Water bottle,5,14.9,0,74.5,4
+ORD-10331,2025-04-09,North,Online,Electronics,Desk lamp,2,34.5,0,69.0,4
+ORD-10332,2025-04-10,North,Store,Home,Wall clock,2,27.4,0,54.8,5
+ORD-10333,2025-04-10,West,Online,Books,Notebook set,3,8.9,10,24.03,2
+ORD-10334,2025-04-11,,Online,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-10335,2025-04-11,North,Online,Home,Cotton towel,1,12.5,5,11.88,5
+ORD-10336,2025-04-11,West,Store,Electronics,Smart plug,4,19.9,10,71.64,4
+ORD-10336,2025-04-11,West,Store,Electronics,Smart plug,4,19.9,10,71.64,4
+ORD-10337,2025-04-12,South,Online,Sports,Jump rope,5,11.0,15,46.75,4
+ORD-10338,2025-04-12,North,Phone,Home,Ceramic mug,1,9.8,0,9.8,5
+ORD-10339,2025-04-13,South,Online,Electronics,Smart plug,4,19.9,15,67.66,4
+ORD-10340,2025-04-13,East,Online,Electronics,Wireless headphones,1,79.0,5,75.05,4
+ORD-10341,2025-04-13,West,Store,Sports,Jump rope,1,11.0,10,9.9,3
+ORD-10342,2025-04-13,South,Online,Electronics,Desk lamp,2,34.5,0,69.0,5
+ORD-10343,2025-04-13,South,Online,Sports,Running belt,1,18.5,0,18.5,4
+ORD-10344,2025-04-14,South,Online,Electronics,Smart plug,3,19.9,10,53.73,4
+ORD-10345,2025-04-14,West,Phone,Home,Cotton towel,1,12.5,10,11.25,4
+ORD-10346,2025-04-14,East,Online,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-10347,2025-04-14,North,Online,Sports,Jump rope,3,11.0,0,33.0,5
+ORD-10348,2025-04-14,West,Store,Books,Cookbook,1,24.0,10,21.6,4
+ORD-10349,2025-04-15,North,Online,Electronics,Wireless headphones,3,79.0,0,237.0,5
+ORD-10350,2025-04-15,South,Online,Electronics,Smart plug,2,19.9,0,39.8,5
+ORD-10351,2025-04-15,West,Online,Sports,Water bottle,4,14.9,0,59.6,3
+ORD-10352,2025-04-15,South,Online,Electronics,Desk lamp,4,34.5,0,138.0,3
+ORD-10353,2025-04-16,South,Online,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-10354,2025-04-16,North,Phone,Electronics,Smart plug,3,19.9,0,59.7,5
+ORD-10355,2025-04-16,North,Store,Electronics,Smart plug,1,19.9,10,17.91,4
+ORD-10356,2025-04-16,South,Online,Home,Throw pillow,5,21.0,5,99.75,5
+ORD-10357,2025-04-16,North,Store,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10358,2025-04-17,East,Online,Electronics,Wireless headphones,1,79.0,5,75.05,3
+ORD-10359,2025-04-17,West,Phone,Electronics,Wireless headphones,2,79.0,5,150.1,5
+ORD-10360,2025-04-18,North,Store,Electronics,Desk lamp,3,34.5,10,93.15,4
+ORD-10361,2025-04-18,West,Phone,Electronics,Desk lamp,5,34.5,0,172.5,4
+ORD-10362,2025-04-18,East,Store,Sports,Water bottle,3,14.9,0,44.7,5
+ORD-10363,2025-04-19,South,Online,Books,Travel guide,2,17.5,15,29.75,4
+ORD-10364,2025-04-19,North,Online,Sports,Running belt,1,18.5,0,18.5,4
+ORD-10365,2025-04-19,South,Online,Sports,Yoga mat,4,25.0,0,100.0,3
+ORD-10366,2025-04-20,North,Online,Sports,Water bottle,2,14.9,0,29.8,3
+ORD-10367,2025-04-20,West,Store,Home,Wall clock,4,27.4,10,98.64,4
+ORD-10368,2025-04-20,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-10369,2025-04-20,North,Online,Home,Cotton towel,1,12.5,0,12.5,4
+ORD-10370,2025-04-20,North,Store,Books,Cookbook,1,24.0,10,21.6,5
+ORD-10371,2025-04-21,West,Online,Electronics,Webcam,2,58.0,5,110.2,5
+ORD-10372,2025-04-21,East,Online,Electronics,Desk lamp,3,34.5,0,103.5,4
+ORD-10373,2025-04-21,North,Store,Home,Wall clock,1,27.4,20,21.92,4
+ORD-10374,2025-04-22,North,Online,Home,Ceramic mug,1,9.8,0,9.8,
+ORD-10375,2025-04-22,South,Online,Sports,Yoga mat,1,25.0,0,25.0,2
+ORD-10376,2025-04-22,West,Online,Electronics,Smart plug,1,19.9,15,16.91,2
+ORD-10377,2025-04-22,North,Online,Home,Throw pillow,1,21.0,0,21.0,4
+ORD-10378,2025-04-22,north ,Online,Home,Ceramic mug,1,9.8,10,8.82,4
+ORD-10379,2025-04-23,West,Phone,Home,Cotton towel,4,12.5,10,45.0,3
+ORD-10380,2025-04-23,South,Phone,Electronics,Webcam,1,58.0,10,52.2,3
+ORD-10381,2025-04-24,West,Online,Sports,Running belt,1,18.5,20,14.8,
+ORD-10382,2025-04-24,West,Online,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-10383,2025-04-24,South,Store,Electronics,Wireless headphones,1,79.0,0,79.0,
+ORD-10384,2025-04-25,West,Store,Electronics,Smart plug,2,19.9,0,39.8,4
+ORD-10385,2025-04-25,East,Online,Sports,Jump rope,1,11.0,0,11.0,4
+ORD-10386,2025-04-26,South,Online,Books,Cookbook,1,24.0,5,22.8,3
+ORD-10387,2025-04-26,East,Phone,Electronics,Smart plug,2,19.9,10,35.82,2
+ORD-10388,2025-04-26,South,Online,Sports,Jump rope,1,11.0,15,9.35,4
+ORD-10389,2025-04-27,North,Online,Books,Notebook set,3,8.9,0,26.7,2
+ORD-10390,2025-04-27,South,Online,Home,Wall clock,1,27.4,5,26.03,3
+ORD-10391,2025-04-27,West,Online,Electronics,Webcam,1,58.0,10,52.2,5
+ORD-10392,2025-04-27,West,Online,Electronics,Wireless headphones,2,79.0,10,142.2,4
+ORD-10393,2025-04-28,North,Online,Sports,Running belt,1,18.5,0,18.5,5
+ORD-10394,2025-04-28,East,Online,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-10395,2025-04-28,North,Online,Home,Ceramic mug,3,9.8,0,29.4,5
+ORD-10396,2025-04-28,North,Online,Sports,Water bottle,5,14.9,15,63.32,1
+ORD-10397,2025-04-29,West,Store,Home,Cotton towel,5,12.5,0,62.5,4
+ORD-10398,2025-04-29,East,Store,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-10399,2025-04-29,North,Online,Home,Wall clock,4,27.4,10,98.64,4
+ORD-10400,2025-04-30,North,N/A,Books,Travel guide,2,17.5,15,29.75,4
+ORD-10401,2025-04-30,North,Online,Electronics,Smart plug,3,19.9,15,50.74,5
+ORD-10402,2025-04-30,North,Store,Electronics,Wireless headphones,1,79.0,10,71.1,3
+ORD-10403,2025-04-30,West,Store,Electronics,Smart plug,1,19.9,10,17.91,5
+ORD-10404,2025-05-01,East,Online,Sports,Yoga mat,1,25.0,20,20.0,3
+ORD-10405,2025-05-01,North,Online,Electronics,Smart plug,1,19.9,15,16.91,4
+ORD-10406,2025-05-01,East,Online,Sports,Running belt,4,18.5,10,66.6,3
+ORD-10407,2025-05-01,South,Online,Electronics,Desk lamp,1,34.5,10,31.05,1
+ORD-10408,2025-05-01,South,Online,Home,Wall clock,2,27.4,0,54.8,4
+ORD-10409,2025-05-01,East,Online,Home,Throw pillow,1,21.0,10,18.9,5
+ORD-10410,2025-05-02,north ,Store,Books,Cookbook,4,24.0,0,96.0,4
+ORD-10411,2025-05-02,East,Online,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-10412,2025-05-02,North,Online,Electronics,Smart plug,1,19.9,15,16.91,2
+ORD-10413,2025-05-03,South,Store,Electronics,Wireless headphones,2,79.0,10,142.2,5
+ORD-10414,2025-05-03,South,Online,Home,Cotton towel,4,12.5,10,45.0,
+ORD-10415,2025-05-03,South,Online,Home,Wall clock,1,27.4,10,24.66,4
+ORD-10416,2025-05-04,South,Online,Sports,Water bottle,3,14.9,0,44.7,5
+ORD-10417,2025-05-04,West,Store,Sports,Water bottle,1,14.9,0,14.9,3
+ORD-10418,2025-05-04,North,Online,Electronics,Desk lamp,4,34.5,0,138.0,4
+ORD-10419,2025-05-05,North,Online,Home,Ceramic mug,1,9.8,10,8.82,4
+ORD-10420,2025-05-05,East,Online,Books,Travel guide,2,17.5,0,35.0,3
+ORD-10421,2025-05-05,East,Online,Sports,Yoga mat,2,25.0,0,50.0,1
+ORD-10422,2025-05-06,South,Online,Sports,Yoga mat,1,25.0,0,25.0,5
+ORD-10423,2025-05-06,East,Online,Sports,Running belt,4,18.5,5,70.3,4
+ORD-10424,2025-05-06,North,Store,Electronics,Wireless headphones,1,79.0,20,63.2,3
+ORD-10425,2025-05-07,East,Store,Books,Notebook set,2,8.9,0,17.8,2
+ORD-10426,2025-05-07,South,Online,Sports,Water bottle,1,14.9,0,14.9,5
+ORD-10427,2025-05-07,North,Store,Home,Wall clock,2,27.4,0,54.8,4
+ORD-10428,2025-05-07,North,Online,Books,Notebook set,3,8.9,0,26.7,4
+ORD-10429,2025-05-07,South,N/A,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-10430,2025-05-08,East,Store,Electronics,Smart plug,1,19.9,0,19.9,1
+ORD-10431,2025-05-08,South,Store,Sports,Jump rope,1,11.0,0,11.0,5
+ORD-10432,2025-05-08,West,Online,Home,Wall clock,4,27.4,0,109.6,5
+ORD-10433,2025-05-08,South,Store,Sports,Running belt,2,18.5,15,31.45,3
+ORD-10434,2025-05-09,East,Online,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-10435,2025-05-09,North,Online,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-10436,2025-05-09,South,Online,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-10437,2025-05-10,West,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-10438,2025-05-10,North,Online,Electronics,Desk lamp,3,34.5,0,103.5,3
+ORD-10439,2025-05-10,North,Online,Home,Cotton towel,1,12.5,10,11.25,
+ORD-10440,2025-05-10,North,Online,Books,Notebook set,1,8.9,0,8.9,5
+ORD-10441,2025-05-10,West,Online,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-10442,2025-05-10,West,Online,Books,Cookbook,2,24.0,0,48.0,4
+ORD-10443,2025-05-11,East,Store,Home,Wall clock,2,27.4,10,49.32,4
+ORD-10444,2025-05-11,East,Store,Home,Wall clock,1,27.4,0,27.4,4
+ORD-10445,2025-05-11,East,Store,Home,Throw pillow,1,21.0,20,16.8,4
+ORD-10446,2025-05-11,East,Online,Home,Wall clock,1,27.4,0,27.4,4
+ORD-10447,2025-05-11,West,Online,Books,Travel guide,3,17.5,0,52.5,5
+ORD-10448,2025-05-12,South,Online,Electronics,Webcam,3,58.0,0,174.0,1
+ORD-10449,2025-05-12,North,Online,Home,Ceramic mug,1,9.8,0,9.8,5
+ORD-10450,2025-05-13,North,Store,Electronics,Wireless headphones,3,79.0,20,189.6,4
+ORD-10451,2025-05-13,West,Online,Home,Cotton towel,4,12.5,0,50.0,4
+ORD-10452,2025-05-13,South,Store,Electronics,Webcam,1,58.0,20,46.4,5
+ORD-10453,2025-05-13,East,Store,Electronics,Webcam,1,58.0,0,58.0,3
+ORD-10454,2025-05-14,South,Online,Home,Wall clock,1,27.4,5,26.03,1
+ORD-10455,2025-05-14,East,Online,Electronics,Smart plug,3,19.9,15,50.74,3
+ORD-10456,2025-05-14,West,Online,Sports,Yoga mat,2,25.0,0,50.0,4
+ORD-10457,2025-05-14,South,Online,Books,Notebook set,5,8.9,0,44.5,5
+ORD-10458,2025-05-15,North,Online,Sports,Running belt,2,18.5,0,37.0,4
+ORD-10459,2025-05-15,South,Store,Electronics,Smart plug,2,19.9,15,33.83,4
+ORD-10460,2025-05-15,North,Online,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10461,2025-05-15,South,Online,Electronics,Wireless headphones,1,79.0,5,75.05,5
+ORD-10462,2025-05-16,South,Online,Sports,Jump rope,1,11.0,0,11.0,5
+ORD-10463,2025-05-16,East,Store,Electronics,Smart plug,3,19.9,15,50.74,5
+ORD-10464,2025-05-16,North,Phone,Sports,Yoga mat,2,25.0,0,50.0,5
+ORD-10465,2025-05-16,South,Online,Home,Ceramic mug,4,9.8,0,39.2,5
+ORD-10466,2025-05-16,North,Online,Electronics,Smart plug,1,19.9,0,19.9,5
+ORD-10467,2025-05-16,North,Online,Home,Ceramic mug,1,9.8,0,9.8,2
+ORD-10468,2025-05-17,East,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10469,2025-05-17,South,Store,Electronics,Webcam,2,58.0,0,116.0,2
+ORD-10470,2025-05-17,South,Phone,Books,Travel guide,3,17.5,15,44.62,4
+ORD-10471,2025-05-18,North,Store,Books,Cookbook,2,24.0,0,48.0,5
+ORD-10472,2025-05-18,West,Online,Electronics,Webcam,2,58.0,0,116.0,5
+ORD-10473,2025-05-18,South,Store,Electronics,Wireless headphones,5,79.0,10,355.5,3
+ORD-10474,2025-05-19,North,Store,Home,Ceramic mug,1,9.8,5,9.31,5
+ORD-10475,2025-05-19,East,Phone,Sports,Jump rope,3,11.0,15,28.05,4
+ORD-10476,2025-05-20,East,Online,Electronics,Desk lamp,138,34.5,0,4761.0,5
+ORD-10477,2025-05-20,North,Phone,Electronics,Webcam,3,58.0,10,156.6,4
+ORD-10478,2025-05-20,West,Store,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-10479,2025-05-20,East,Online,Electronics,Webcam,1,58.0,10,52.2,3
+ORD-10480,2025-05-21,North,Phone,Books,Travel guide,3,17.5,0,52.5,4
+ORD-10481,2025-05-21,South,Online,Books,Travel guide,2,17.5,5,33.25,5
+ORD-10482,2025-05-21,South,Online,Books,Cookbook,1,24.0,10,21.6,4
+ORD-10483,2025-05-21,East,Online,Sports,Water bottle,1,14.9,5,14.15,5
+ORD-10484,2025-05-22,North,Store,Home,Wall clock,2,27.4,0,54.8,5
+ORD-10485,2025-05-22,South,Online,Electronics,Webcam,3,58.0,0,174.0,3
+ORD-10486,2025-05-22,South,Online,Sports,Jump rope,3,11.0,0,33.0,5
+ORD-10487,2025-05-22,East,Online,Electronics,Desk lamp,3,34.5,10,93.15,5
+ORD-10488,2025-05-23,East,Phone,Sports,Jump rope,3,11.0,0,33.0,4
+ORD-10489,2025-05-23,East,Store,Electronics,Desk lamp,3,34.5,0,103.5,4
+ORD-10490,2025-05-23,North,Online,Home,Throw pillow,1,21.0,0,21.0,5
+ORD-10491,2025-05-23,North,Online,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-10492,2025-05-23,East,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10493,2025-05-24,West,Online,Home,Wall clock,3,27.4,0,82.2,4
+ORD-10494,2025-05-24,South,Online,Books,Cookbook,1,24.0,0,24.0,
+ORD-10495,2025-05-24,North,Online,Electronics,Webcam,2,58.0,5,110.2,5
+ORD-10496,2025-05-24,East,Online,Home,Wall clock,1,27.4,10,24.66,4
+ORD-10497,2025-05-25,West,Online,Electronics,Wireless headphones,2,79.0,0,158.0,4
+ORD-10498,2025-05-25,West,Store,Electronics,Smart plug,3,19.9,10,53.73,3
+ORD-10499,2025-05-25,West,Store,Home,Cotton towel,1,12.5,20,10.0,4
+ORD-10500,2025-05-25,South,Online,Sports,Yoga mat,1,25.0,5,23.75,4
+ORD-10501,2025-05-25,West,Online,Electronics,Smart plug,2,19.9,0,39.8,4
+ORD-10502,2025-05-26,North,Phone,Electronics,Smart plug,3,19.9,15,50.74,3
+ORD-10503,2025-05-26,North,Online,Home,Wall clock,5,27.4,0,137.0,3
+ORD-10504,2025-05-26,East,Phone,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10505,2025-05-26,North,Online,Sports,Running belt,2,18.5,0,37.0,2
+ORD-10506,2025-05-27,South,Online,Home,Wall clock,2,27.4,10,49.32,4
+ORD-10507,2025-05-27,,Online,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10508,2025-05-27,South,Online,Electronics,Webcam,2,58.0,10,104.4,
+ORD-10508,2025-05-27,South,Online,Electronics,Webcam,2,58.0,10,104.4,
+ORD-10509,2025-05-27,North,Online,Electronics,Wireless headphones,1,79.0,10,71.1,5
+ORD-10510,2025-05-28,South,Store,Electronics,Smart plug,1,19.9,0,19.9,5
+ORD-10511,2025-05-28,South,Online,Home,Ceramic mug,2,9.8,0,19.6,4
+ORD-10512,2025-05-29,West,Online,Electronics,Wireless headphones,2,79.0,5,150.1,5
+ORD-10513,2025-05-29,South,Online,Home,Ceramic mug,3,9.8,10,26.46,
+ORD-10514,2025-05-29,West,Online,Books,Travel guide,4,17.5,0,70.0,3
+ORD-10515,2025-05-29,South,Online,Books,Notebook set,3,8.9,0,26.7,5
+ORD-10516,2025-05-30,North,Online,Home,Wall clock,1,27.4,15,23.29,4
+ORD-10517,2025-05-30,,Online,Electronics,Smart plug,2,19.9,0,39.8,4
+ORD-10518,2025-05-30,North,Phone,Electronics,Webcam,3,58.0,0,174.0,5
+ORD-10519,2025-05-30,North,Online,Electronics,Desk lamp,3,34.5,10,93.15,4
+ORD-10520,2025-05-30,North,Online,Electronics,Wireless headphones,2,79.0,10,142.2,3
+ORD-10521,2025-05-30,South,Store,Home,Wall clock,3,27.4,0,82.2,4
+ORD-10522,2025-06-01,North,Online,Books,Cookbook,2,24.0,0,48.0,3
+ORD-10523,2025-06-01,North,Online,Electronics,Desk lamp,2,34.5,10,62.1,4
+ORD-10524,2025-06-01,West,Online,Electronics,Smart plug,3,19.9,15,50.74,4
+ORD-10525,2025-06-02,North,Online,Sports,Yoga mat,1,25.0,0,25.0,4
+ORD-10526,2025-06-02,North,Online,Electronics,Smart plug,2,19.9,0,39.8,5
+ORD-10527,2025-06-02,North,Online,Books,Travel guide,1,17.5,0,17.5,5
+ORD-10528,2025-06-02,South,Online,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10529,2025-06-02,North,Online,Books,Cookbook,5,24.0,5,114.0,4
+ORD-10530,2025-06-03,West,Store,Electronics,Smart plug,4,19.9,0,79.6,3
+ORD-10531,2025-06-03,South,Store,Books,Notebook set,2,8.9,15,15.13,5
+ORD-10532,2025-06-03,South,Online,Electronics,Wireless headphones,4,79.0,0,316.0,4
+ORD-10533,2025-06-03,South,Online,Home,Wall clock,1,27.4,0,27.4,4
+ORD-10534,2025-06-04,South,Online,Home,Cotton towel,4,12.5,0,50.0,3
+ORD-10535,2025-06-04,South,Online,Electronics,Wireless headphones,2,79.0,0,158.0,4
+ORD-10536,2025-06-04,South,Store,Sports,Running belt,2,18.5,0,37.0,4
+ORD-10537,2025-06-04,South,Online,Books,Cookbook,4,24.0,0,96.0,4
+ORD-10538,2025-06-05,South,Store,Electronics,Desk lamp,2,34.5,20,55.2,3
+ORD-10539,2025-06-05,North,Online,Home,Cotton towel,2,12.5,0,25.0,5
+ORD-10540,2025-06-05,East,Online,Home,Ceramic mug,1,9.8,5,9.31,
+ORD-10541,2025-06-05,,Online,Home,Cotton towel,2,12.5,5,23.75,5
+ORD-10542,2025-06-05,South,N/A,Electronics,Wireless headphones,2,79.0,15,134.3,4
+ORD-10543,2025-06-05,West,Online,Sports,Jump rope,1,11.0,0,11.0,3
+ORD-10544,2025-06-06,North,Store,Electronics,Webcam,3,58.0,0,174.0,4
+ORD-10545,2025-06-06,North,Store,Electronics,Smart plug,2,19.9,15,33.83,2
+ORD-10546,2025-06-06,East,Online,Electronics,Wireless headphones,1,79.0,10,71.1,
+ORD-10547,2025-06-06,South,Store,Home,Cotton towel,1,12.5,0,12.5,5
+ORD-10548,2025-06-06,South,Online,Sports,Water bottle,1,14.9,0,14.9,5
+ORD-10549,2025-06-06,North,Store,Electronics,Desk lamp,3,34.5,5,98.32,4
+ORD-10550,2025-06-07,North,Online,Books,Travel guide,1,17.5,0,17.5,4
+ORD-10551,2025-06-07,North,Online,Sports,Running belt,1,18.5,0,18.5,4
+ORD-10552,2025-06-07,East,Online,Electronics,Desk lamp,1,34.5,10,31.05,1
+ORD-10553,2025-06-08,West,Online,Books,Notebook set,1,8.9,10,8.01,3
+ORD-10554,2025-06-08,North,Online,Electronics,Desk lamp,4,34.5,0,138.0,5
+ORD-10555,2025-06-09,West,Store,Electronics,Desk lamp,3,34.5,0,103.5,
+ORD-10556,2025-06-09,South,Online,Sports,Yoga mat,2,25.0,15,42.5,
+ORD-10557,2025-06-09,West,Online,Sports,Jump rope,1,11.0,0,11.0,5
+ORD-10558,2025-06-10,North,Online,Home,Ceramic mug,2,9.8,0,19.6,5
+ORD-10559,2025-06-10,South,Online,Sports,Water bottle,2,14.9,0,29.8,4
+ORD-10560,2025-06-10,South,Online,Electronics,Desk lamp,1,34.5,0,34.5,3
+ORD-10561,2025-06-11,East,Online,Home,Ceramic mug,3,9.8,0,29.4,3
+ORD-10562,2025-06-12,West,Online,Sports,Jump rope,1,11.0,15,9.35,4
+ORD-10563,2025-06-12,West,Online,Electronics,Desk lamp,2,34.5,0,69.0,2
+ORD-10564,2025-06-12,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,3
+ORD-10565,2025-06-12,South,Online,Electronics,Webcam,1,58.0,0,58.0,
+ORD-10566,2025-06-12,East,Phone,Electronics,Wireless headphones,3,79.0,0,237.0,4
+ORD-10567,2025-06-13,West,Online,Electronics,Wireless headphones,1,79.0,5,75.05,3
+ORD-10568,2025-06-13,North,Online,Home,Throw pillow,2,21.0,10,37.8,4
+ORD-10569,2025-06-13,South,Phone,Books,Travel guide,1,17.5,0,17.5,4
+ORD-10570,2025-06-13,East,Store,Books,Travel guide,4,17.5,0,70.0,5
+ORD-10571,2025-06-14,East,Online,Electronics,Desk lamp,3,34.5,10,93.15,5
+ORD-10572,2025-06-14,South,Online,Books,Notebook set,4,8.9,0,35.6,4
+ORD-10573,2025-06-14,East,Online,Sports,Water bottle,3,14.9,5,42.47,5
+ORD-10574,2025-06-14,South,Online,Home,Throw pillow,1,21.0,0,21.0,5
+ORD-10575,2025-06-15,North,Online,Electronics,Smart plug,4,19.9,0,79.6,4
+ORD-10576,2025-06-15,East,Store,Sports,Running belt,1,18.5,0,18.5,5
+ORD-10577,2025-06-16,North,Online,Sports,Running belt,4,18.5,10,66.6,5
+ORD-10578,2025-06-16,South,Online,Home,Wall clock,2,27.4,0,54.8,5
+ORD-10579,2025-06-17,East,Online,Home,Cotton towel,1,12.5,15,10.62,5
+ORD-10580,2025-06-17,,Store,Home,Throw pillow,2,21.0,0,42.0,4
+ORD-10581,2025-06-17,North,Online,Electronics,Desk lamp,5,34.5,0,172.5,4
+ORD-10582,2025-06-17,North,Online,Electronics,Desk lamp,1,34.5,0,34.5,
+ORD-10583,2025-06-17,South,Store,Books,Cookbook,2,24.0,0,48.0,4
+ORD-10584,2025-06-18,North,Online,Sports,Running belt,1,18.5,5,17.57,5
+ORD-10585,2025-06-18,East,Store,Books,Notebook set,3,8.9,10,24.03,4
+ORD-10586,2025-06-18,East,Online,Electronics,Smart plug,4,19.9,5,75.62,4
+ORD-10587,2025-06-18,West,Store,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-10588,2025-06-18,East,Store,Sports,Jump rope,1,11.0,10,9.9,5
+ORD-10589,2025-06-18,West,Store,Home,Cotton towel,1,12.5,5,11.88,5
+ORD-10590,2025-06-19,,Online,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-10591,2025-06-19,North,Online,Books,Notebook set,1,8.9,0,8.9,4
+ORD-10591,2025-06-19,North,Online,Books,Notebook set,1,8.9,0,8.9,4
+ORD-10592,2025-06-19,West,Online,Home,Throw pillow,1,21.0,0,21.0,3
+ORD-10593,2025-06-19,North,Online,Sports,Jump rope,1,11.0,0,11.0,4
+ORD-10594,2025-06-19,West,Online,Home,Ceramic mug,2,9.8,0,19.6,4
+ORD-10595,2025-06-20,North,Online,Books,Cookbook,1,24.0,10,21.6,4
+ORD-10596,2025-06-20,South,Store,Electronics,Webcam,1,58.0,0,58.0,
+ORD-10597,2025-06-21,North,Online,Electronics,Desk lamp,2,34.5,0,69.0,4
+ORD-10598,2025-06-21,West,Online,Electronics,Webcam,1,58.0,0,58.0,3
+ORD-10599,2025-06-21,South,Online,Electronics,Webcam,1,58.0,10,52.2,5
+ORD-10600,2025-06-21,North,Store,Electronics,Webcam,1,58.0,10,52.2,5
+ORD-10601,2025-06-21,West,Online,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-10602,2025-06-22,,Store,Sports,Water bottle,5,14.9,10,67.05,3
+ORD-10603,2025-06-23,North,Online,Home,Wall clock,2,27.4,0,54.8,2
+ORD-10604,2025-06-23,West,Online,Home,Wall clock,1,27.4,0,27.4,
+ORD-10605,2025-06-23,South,Online,Home,Cotton towel,1,12.5,10,11.25,1
+ORD-10606,2025-06-23,East,Online,Sports,Running belt,1,18.5,10,16.65,4
+ORD-10607,2025-06-23,north ,Online,Home,Throw pillow,1,21.0,0,21.0,3
+ORD-10608,2025-06-24,North,Online,Sports,Water bottle,2,14.9,0,29.8,4
+ORD-10609,2025-06-24,North,Online,Electronics,Desk lamp,1,34.5,5,32.77,
+ORD-10610,2025-06-24,West,Online,Electronics,Smart plug,4,19.9,10,71.64,4
+ORD-10611,2025-06-24,West,Online,Home,Cotton towel,2,12.5,0,25.0,5
+ORD-10612,2025-06-25,South,Online,Books,Cookbook,1,24.0,5,22.8,5
+ORD-10612,2025-06-25,South,Online,Books,Cookbook,1,24.0,5,22.8,5
+ORD-10613,2025-06-25,North,Store,Sports,Yoga mat,1,25.0,0,25.0,1
+ORD-10614,2025-06-26,South,Store,Sports,Running belt,2,18.5,0,37.0,2
+ORD-10615,2025-06-27,East,Store,Home,Wall clock,1,27.4,5,26.03,5
+ORD-10616,2025-06-27,North,Online,Books,Notebook set,5,8.9,0,44.5,2
+ORD-10617,2025-06-27,South,Store,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-10618,2025-06-27,West,Phone,Books,Notebook set,2,8.9,0,17.8,3
+ORD-10619,2025-06-28,South,Online,Sports,Yoga mat,4,25.0,0,100.0,5
+ORD-10620,2025-06-28,South,Online,Home,Cotton towel,2,12.5,0,25.0,4
+ORD-10621,2025-06-28,North,Online,Books,Notebook set,1,8.9,0,8.9,2
+ORD-10622,2025-06-28,South,Online,Home,Wall clock,2,27.4,10,49.32,3
+ORD-10623,2025-06-29,East,Phone,Electronics,Wireless headphones,2,79.0,5,150.1,3
+ORD-10624,2025-06-29,West,Store,Books,Cookbook,1,24.0,0,24.0,4
+ORD-10625,2025-06-29,East,Online,Electronics,Webcam,2,58.0,20,92.8,5
+ORD-10626,2025-06-30,East,Online,Electronics,Wireless headphones,5,79.0,0,395.0,4
+ORD-10627,2025-06-30,,Online,Home,Throw pillow,1,21.0,0,21.0,5
+ORD-10628,2025-07-01,West,Online,Home,Cotton towel,5,12.5,10,56.25,5
+ORD-10629,2025-07-01,South,Online,Sports,Yoga mat,4,25.0,0,100.0,4
+ORD-10630,2025-07-01,West,Phone,Books,Notebook set,2,8.9,0,17.8,5
+ORD-10631,2025-07-02,South,Online,Sports,Yoga mat,1,25.0,0,25.0,5
+ORD-10632,2025-07-02,South,Online,Home,Cotton towel,2,12.5,0,25.0,5
+ORD-10633,2025-07-02,East,Online,Books,Travel guide,1,17.5,0,17.5,2
+ORD-10634,2025-07-02,West,Store,Books,Travel guide,1,17.5,0,17.5,4
+ORD-10635,2025-07-02,North,Phone,Sports,Jump rope,1,11.0,0,11.0,4
+ORD-10636,2025-07-03,North,Store,Home,Wall clock,1,27.4,0,27.4,5
+ORD-10637,2025-07-03,North,Store,Home,Wall clock,1,27.4,0,27.4,5
+ORD-10638,2025-07-03,North,Online,Books,Notebook set,1,8.9,15,7.57,4
+ORD-10639,2025-07-04,North,Phone,Home,Wall clock,2,27.4,5,52.06,4
+ORD-10640,2025-07-04,North,Store,Sports,Running belt,1,18.5,0,18.5,4
+ORD-10641,2025-07-05,North,Online,Electronics,Smart plug,2,19.9,0,39.8,5
+ORD-10642,2025-07-05,West,Store,Electronics,Desk lamp,1,34.5,5,32.77,5
+ORD-10643,2025-07-05,South,Online,Electronics,Wireless headphones,1,79.0,5,75.05,4
+ORD-10644,2025-07-05,West,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10645,2025-07-06,South,Online,Electronics,Smart plug,4,19.9,0,79.6,4
+ORD-10646,2025-07-06,North,Online,Electronics,Wireless headphones,3,79.0,0,237.0,4
+ORD-10647,2025-07-06,South,Store,Sports,Water bottle,2,14.9,5,28.31,4
+ORD-10648,2025-07-07,North,Online,Sports,Yoga mat,2,25.0,0,50.0,4
+ORD-10649,2025-07-07,East,Store,Electronics,Wireless headphones,1,79.0,10,71.1,5
+ORD-10650,2025-07-08,South,Store,Electronics,Wireless headphones,5,79.0,10,355.5,3
+ORD-10651,2025-07-08,North,Online,Sports,Yoga mat,1,25.0,10,22.5,4
+ORD-10652,2025-07-08,East,Online,Books,Travel guide,1,17.5,15,14.88,4
+ORD-10653,2025-07-08,North,Store,Home,Throw pillow,2,21.0,0,42.0,5
+ORD-10654,2025-07-09,East,Store,Electronics,Wireless headphones,3,79.0,0,237.0,3
+ORD-10655,2025-07-09,East,Phone,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10656,2025-07-09,South,Online,Electronics,Webcam,3,58.0,0,174.0,4
+ORD-10657,2025-07-10,West,Online,Electronics,Desk lamp,2,34.5,0,69.0,4
+ORD-10658,2025-07-10,West,Store,Electronics,Desk lamp,5,34.5,5,163.88,4
+ORD-10659,2025-07-10,East,Online,Home,Wall clock,1,27.4,5,26.03,5
+ORD-10660,2025-07-10,South,Store,Books,Cookbook,1,24.0,5,22.8,2
+ORD-10661,2025-07-10,West,Online,Books,Cookbook,2,24.0,15,40.8,4
+ORD-10662,2025-07-10,South,Online,Sports,Jump rope,116,11.0,0,1276.0,4
+ORD-10663,2025-07-11,West,Store,Books,Cookbook,1,24.0,15,20.4,3
+ORD-10664,2025-07-11,North,Store,Books,Travel guide,2,17.5,0,35.0,4
+ORD-10665,2025-07-11,East,Online,Sports,Jump rope,2,11.0,15,18.7,5
+ORD-10666,2025-07-11,West,Phone,Sports,Running belt,1,18.5,15,15.72,4
+ORD-10667,2025-07-12,North,Phone,Home,Wall clock,1,27.4,0,27.4,
+ORD-10668,2025-07-12,North,Phone,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10669,2025-07-12,East,Online,Books,Cookbook,3,24.0,10,64.8,
+ORD-10670,2025-07-12,North,Online,Electronics,Wireless headphones,5,79.0,0,395.0,5
+ORD-10671,2025-07-13,North,Online,Electronics,Smart plug,2,19.9,0,39.8,3
+ORD-10672,2025-07-14,North,Online,Electronics,Webcam,1,58.0,20,46.4,5
+ORD-10673,2025-07-14,West,Phone,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-10674,2025-07-14,East,Online,Home,Ceramic mug,1,9.8,0,9.8,1
+ORD-10675,2025-07-14,South,Online,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-10676,2025-07-15,North,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10677,2025-07-15,West,Online,Home,Ceramic mug,1,9.8,5,9.31,2
+ORD-10678,2025-07-15,East,Online,Electronics,Desk lamp,5,34.5,10,155.25,3
+ORD-10679,2025-07-15,West,Store,Electronics,Smart plug,1,19.9,0,19.9,2
+ORD-10680,2025-07-15,South,Online,Books,Travel guide,2,17.5,0,35.0,3
+ORD-10681,2025-07-16,North,Online,Home,Cotton towel,4,12.5,0,50.0,4
+ORD-10682,2025-07-16,North,Store,Sports,Jump rope,1,11.0,20,8.8,1
+ORD-10683,2025-07-16,North,Online,Electronics,Desk lamp,5,34.5,0,172.5,
+ORD-10684,2025-07-16,South,Online,Electronics,Desk lamp,2,34.5,0,69.0,4
+ORD-10685,2025-07-16,North,Online,Sports,Water bottle,2,14.9,0,29.8,5
+ORD-10686,2025-07-17,South,Online,Home,Ceramic mug,2,9.8,0,19.6,2
+ORD-10687,2025-07-17,South,Online,Home,Throw pillow,1,21.0,0,21.0,3
+ORD-10688,2025-07-18,South,Store,Books,Travel guide,1,17.5,0,17.5,4
+ORD-10689,2025-07-18,South,Store,Home,Ceramic mug,2,9.8,0,19.6,4
+ORD-10690,2025-07-18,North,Phone,Home,Wall clock,5,27.4,5,130.15,5
+ORD-10691,2025-07-19,North,Online,Home,Ceramic mug,1,9.8,10,8.82,5
+ORD-10692,2025-07-19,East,Online,Home,Cotton towel,1,12.5,10,11.25,5
+ORD-10693,2025-07-20,North,Online,Home,Cotton towel,3,12.5,0,37.5,4
+ORD-10694,2025-07-20,North,Online,Home,Cotton towel,2,12.5,0,25.0,5
+ORD-10695,2025-07-20,North,Online,Electronics,Webcam,2,58.0,5,110.2,5
+ORD-10696,2025-07-20,East,Phone,Home,Throw pillow,5,21.0,0,105.0,5
+ORD-10697,2025-07-21,West,Online,Electronics,Smart plug,1,19.9,0,19.9,5
+ORD-10698,2025-07-21,East,Online,Sports,Jump rope,2,11.0,0,22.0,3
+ORD-10699,2025-07-21,North,Online,Sports,Running belt,2,18.5,0,37.0,5
+ORD-10700,2025-07-22,South,Online,Electronics,Smart plug,3,19.9,15,50.74,3
+ORD-10701,2025-07-22,East,Online,Electronics,Smart plug,5,19.9,5,94.52,5
+ORD-10702,2025-07-22,West,Online,Home,Cotton towel,4,12.5,0,50.0,5
+ORD-10703,2025-07-22,South,Online,Sports,Yoga mat,1,25.0,10,22.5,4
+ORD-10704,2025-07-23,North,Online,Electronics,Desk lamp,2,34.5,0,69.0,3
+ORD-10705,2025-07-23,South,Online,Electronics,Smart plug,2,19.9,10,35.82,5
+ORD-10706,2025-07-23,North,Phone,Home,Ceramic mug,5,9.8,10,44.1,4
+ORD-10707,2025-07-24,West,Store,Electronics,Smart plug,2,19.9,10,35.82,4
+ORD-10708,2025-07-24,South,Online,Books,Travel guide,1,17.5,0,17.5,5
+ORD-10709,2025-07-24,South,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10710,2025-07-24,West,Store,Electronics,Desk lamp,3,34.5,0,103.5,3
+ORD-10711,2025-07-24,East,Online,Electronics,Wireless headphones,2,79.0,0,158.0,2
+ORD-10712,2025-07-25,East,Store,Sports,Running belt,1,18.5,10,16.65,4
+ORD-10713,2025-07-25,East,Online,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-10714,2025-07-25,East,Online,Books,Notebook set,3,8.9,20,21.36,4
+ORD-10715,2025-07-26,East,Online,Home,Wall clock,1,27.4,0,27.4,5
+ORD-10716,2025-07-26,North,Online,Sports,Jump rope,2,11.0,15,18.7,5
+ORD-10717,2025-07-26,East,Online,Home,Throw pillow,3,21.0,10,56.7,3
+ORD-10718,2025-07-27,North,Online,Home,Ceramic mug,1,9.8,0,9.8,
+ORD-10719,2025-07-27,North,N/A,Electronics,Desk lamp,4,34.5,5,131.1,5
+ORD-10720,2025-07-27,East,Store,Electronics,Desk lamp,5,34.5,0,172.5,2
+ORD-10721,2025-07-27,East,Online,Books,Cookbook,1,24.0,5,22.8,
+ORD-10722,2025-07-27,South,Store,Home,Wall clock,2,27.4,0,54.8,3
+ORD-10723,2025-07-28,South,Store,Sports,Yoga mat,1,25.0,20,20.0,4
+ORD-10724,2025-07-28,East,Store,Sports,Water bottle,1,14.9,10,13.41,4
+ORD-10725,2025-07-29,West,Phone,Sports,Jump rope,2,11.0,0,22.0,5
+ORD-10726,2025-07-29,East,Store,Home,Cotton towel,1,12.5,15,10.62,3
+ORD-10727,2025-07-29,North,Store,Electronics,Desk lamp,2,34.5,0,69.0,3
+ORD-10728,2025-07-29,North,Online,Home,Throw pillow,1,21.0,0,21.0,5
+ORD-10729,2025-07-29,East,Phone,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-10730,2025-07-29,East,Online,Home,Ceramic mug,1,9.8,20,7.84,5
+ORD-10731,2025-07-30,West,Online,Home,Cotton towel,2,12.5,0,25.0,5
+ORD-10732,2025-07-30,South,Store,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-10733,2025-07-30,East,Online,Books,Travel guide,4,17.5,0,70.0,4
+ORD-10734,2025-07-31,North,Online,Home,Ceramic mug,4,9.8,10,35.28,5
+ORD-10735,2025-07-31,North,Online,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-10736,2025-07-31,North,Store,Sports,Water bottle,4,14.9,0,59.6,4
+ORD-10737,2025-07-31,North,Online,Sports,Running belt,2,18.5,0,37.0,4
+ORD-10738,2025-08-01,West,Online,Electronics,Wireless headphones,1,79.0,0,79.0,1
+ORD-10739,2025-08-01,East,Store,Home,Cotton towel,1,12.5,0,12.5,1
+ORD-10740,2025-08-01,South,Online,Home,Ceramic mug,4,9.8,0,39.2,4
+ORD-10741,2025-08-02,West,Online,Electronics,Wireless headphones,1,79.0,5,75.05,5
+ORD-10742,2025-08-02,East,Phone,Home,Wall clock,1,27.4,15,23.29,5
+ORD-10743,2025-08-02,South,Store,Electronics,Webcam,3,58.0,0,174.0,2
+ORD-10744,2025-08-03,South,Online,Sports,Jump rope,1,11.0,0,11.0,4
+ORD-10745,2025-08-03,North,Online,Electronics,Wireless headphones,4,79.0,0,316.0,4
+ORD-10746,2025-08-03,East,Online,Electronics,Wireless headphones,1,79.0,5,75.05,4
+ORD-10747,2025-08-03,East,Phone,Home,Wall clock,3,27.4,15,69.87,5
+ORD-10748,2025-08-04,South,Online,Electronics,Wireless headphones,2,79.0,0,158.0,5
+ORD-10749,2025-08-04,South,Online,Electronics,Desk lamp,2,34.5,0,69.0,4
+ORD-10750,2025-08-04,east ,Online,Home,Cotton towel,3,12.5,0,37.5,4
+ORD-10751,2025-08-05,West,Online,Home,Throw pillow,3,21.0,0,63.0,5
+ORD-10752,2025-08-05,West,Online,Electronics,Wireless headphones,2,79.0,0,158.0,5
+ORD-10753,2025-08-05,North,Store,Sports,Running belt,1,18.5,0,18.5,5
+ORD-10754,2025-08-06,North,Online,Books,Travel guide,4,17.5,5,66.5,
+ORD-10755,2025-08-06,South,Online,Books,Notebook set,1,8.9,0,8.9,4
+ORD-10756,2025-08-06,West,Phone,Home,Wall clock,1,27.4,0,27.4,4
+ORD-10757,2025-08-06,West,Online,Electronics,Wireless headphones,1,79.0,20,63.2,5
+ORD-10758,2025-08-07,North,Online,Home,Wall clock,1,27.4,10,24.66,5
+ORD-10759,2025-08-07,North,Online,Sports,Jump rope,4,11.0,5,41.8,5
+ORD-10760,2025-08-07,,Online,Sports,Yoga mat,1,25.0,0,25.0,3
+ORD-10761,2025-08-08,,Online,Electronics,Desk lamp,3,34.5,0,103.5,5
+ORD-10762,2025-08-08,West,Phone,Electronics,Smart plug,3,19.9,0,59.7,1
+ORD-10763,2025-08-08,North,Online,Sports,Jump rope,2,11.0,0,22.0,5
+ORD-10764,2025-08-08,East,Online,Books,Notebook set,1,8.9,0,8.9,5
+ORD-10765,2025-08-08,North,Online,Home,Wall clock,4,27.4,0,109.6,5
+ORD-10766,2025-08-09,North,Phone,Home,Ceramic mug,1,9.8,20,7.84,3
+ORD-10767,2025-08-09,North,Online,Sports,Yoga mat,3,25.0,20,60.0,5
+ORD-10768,2025-08-09,North,Online,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-10769,2025-08-09,North,Online,Home,Cotton towel,1,12.5,0,12.5,3
+ORD-10770,2025-08-10,South,Online,Electronics,Desk lamp,2,34.5,0,69.0,5
+ORD-10771,2025-08-10,West,Store,Electronics,Webcam,2,58.0,10,104.4,1
+ORD-10772,2025-08-10,West,Store,Home,Throw pillow,1,21.0,0,21.0,4
+ORD-10773,2025-08-10,North,Store,Home,Throw pillow,4,21.0,0,84.0,5
+ORD-10774,2025-08-10,South,Store,Sports,Jump rope,1,11.0,0,11.0,5
+ORD-10775,2025-08-11,East,Store,Electronics,Webcam,3,58.0,0,174.0,5
+ORD-10776,2025-08-11,South,Store,Electronics,Webcam,2,58.0,0,116.0,4
+ORD-10777,2025-08-11,East,Store,Electronics,Smart plug,4,19.9,0,79.6,5
+ORD-10778,2025-08-12,North,Online,Sports,Water bottle,1,14.9,0,14.9,5
+ORD-10779,2025-08-12,North,Online,Sports,Jump rope,2,11.0,0,22.0,4
+ORD-10779,2025-08-12,North,Online,Sports,Jump rope,2,11.0,0,22.0,4
+ORD-10780,2025-08-12,North,Store,Electronics,Webcam,1,58.0,5,55.1,4
+ORD-10781,2025-08-12,North,Online,Electronics,Desk lamp,1,34.5,5,32.77,5
+ORD-10782,2025-08-13,East,Online,Electronics,Wireless headphones,1,79.0,0,79.0,3
+ORD-10783,2025-08-13,West,Store,Electronics,Wireless headphones,2,79.0,20,126.4,5
+ORD-10784,2025-08-13,North,Phone,Books,Notebook set,1,8.9,0,8.9,3
+ORD-10785,2025-08-14,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-10786,2025-08-14,North,Phone,Electronics,Wireless headphones,3,79.0,10,213.3,4
+ORD-10787,2025-08-14,East,Online,Books,Cookbook,2,24.0,0,48.0,2
+ORD-10788,2025-08-15,South,Store,Electronics,Desk lamp,1,34.5,10,31.05,1
+ORD-10789,2025-08-15,East,Online,Electronics,Wireless headphones,2,79.0,15,134.3,2
+ORD-10790,2025-08-15,North,Online,Electronics,Desk lamp,1,34.5,15,29.32,5
+ORD-10791,2025-08-16,East,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10791,2025-08-16,East,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10792,2025-08-16,East,Phone,Home,Cotton towel,1,12.5,10,11.25,5
+ORD-10793,2025-08-17,North,Online,Home,Ceramic mug,3,9.8,15,24.99,3
+ORD-10794,2025-08-17,West,Store,Sports,Yoga mat,2,25.0,15,42.5,3
+ORD-10795,2025-08-17,South,Online,Electronics,Webcam,1,58.0,5,55.1,5
+ORD-10796,2025-08-18,West,Online,Electronics,Webcam,1,58.0,15,49.3,5
+ORD-10797,2025-08-18,North,Store,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-10798,2025-08-18,East,Store,Home,Wall clock,3,27.4,10,73.98,5
+ORD-10799,2025-08-18,East,Online,Electronics,Wireless headphones,2,79.0,10,142.2,5
+ORD-10800,2025-08-18,East,Online,Electronics,Wireless headphones,2,79.0,5,150.1,5
+ORD-10801,2025-08-19,West,Online,Electronics,Desk lamp,4,34.5,0,138.0,4
+ORD-10802,2025-08-19,,Online,Home,Cotton towel,2,12.5,0,25.0,5
+ORD-10803,2025-08-19,North,Store,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10804,2025-08-19,East,Online,Electronics,Wireless headphones,4,79.0,0,316.0,
+ORD-10805,2025-08-20,South,Online,Electronics,Smart plug,3,19.9,0,59.7,5
+ORD-10806,2025-08-20,East,Store,Books,Travel guide,3,17.5,5,49.88,5
+ORD-10807,2025-08-20,North,Online,Electronics,Webcam,1,58.0,0,58.0,3
+ORD-10808,2025-08-20,North,Online,Home,Wall clock,2,27.4,20,43.84,2
+ORD-10809,2025-08-20,East,Online,Books,Travel guide,1,17.5,15,14.88,3
+ORD-10810,2025-08-20,North,Online,Electronics,Wireless headphones,5,79.0,15,335.75,4
+ORD-10811,2025-08-21,West,Online,Electronics,Smart plug,4,19.9,10,71.64,5
+ORD-10812,2025-08-21,South,Store,Electronics,Desk lamp,2,34.5,10,62.1,3
+ORD-10813,2025-08-21,South,Online,Books,Cookbook,4,24.0,0,96.0,4
+ORD-10814,2025-08-21,North,Online,Electronics,Webcam,1,58.0,5,55.1,1
+ORD-10815,2025-08-22,East,Online,Electronics,Webcam,1,58.0,0,58.0,2
+ORD-10816,2025-08-22,West,Store,Home,Wall clock,1,27.4,10,24.66,4
+ORD-10817,2025-08-22,East,Online,Home,Cotton towel,3,12.5,0,37.5,5
+ORD-10818,2025-08-22,North,Online,Sports,Yoga mat,1,25.0,0,25.0,4
+ORD-10819,2025-08-23,East,Store,Books,Notebook set,1,8.9,20,7.12,3
+ORD-10820,2025-08-23,North,Online,Sports,Jump rope,1,11.0,15,9.35,3
+ORD-10821,2025-08-24,North,Store,Sports,Water bottle,3,14.9,15,38.0,2
+ORD-10822,2025-08-24,North,Online,Sports,Water bottle,1,14.9,10,13.41,4
+ORD-10823,2025-08-24,East,Store,Electronics,Desk lamp,1,34.5,20,27.6,2
+ORD-10824,2025-08-24,East,Store,Sports,Water bottle,1,14.9,5,14.15,3
+ORD-10825,2025-08-25,North,Online,Books,Cookbook,1,24.0,5,22.8,5
+ORD-10826,2025-08-25,North,Online,Sports,Running belt,1,18.5,0,18.5,5
+ORD-10827,2025-08-25,South,Store,Sports,Running belt,1,18.5,0,18.5,
+ORD-10828,2025-08-25,North,Online,Home,Throw pillow,1,21.0,10,18.9,5
+ORD-10829,2025-08-26,North,Online,Home,Wall clock,3,27.4,0,82.2,3
+ORD-10830,2025-08-26,North,Online,Home,Ceramic mug,1,9.8,0,9.8,3
+ORD-10831,2025-08-26,North,Store,Sports,Yoga mat,1,25.0,15,21.25,5
+ORD-10832,2025-08-26,North,Online,Home,Wall clock,1,27.4,0,27.4,4
+ORD-10833,2025-08-26,North,Store,Sports,Water bottle,2,14.9,0,29.8,5
+ORD-10834,2025-08-27,West,Online,Sports,Water bottle,1,14.9,0,14.9,5
+ORD-10835,2025-08-27,South,Online,Sports,Running belt,5,18.5,0,92.5,
+ORD-10836,2025-08-27,West,Phone,Electronics,Desk lamp,1,34.5,15,29.32,4
+ORD-10837,2025-08-27,South,Online,Electronics,Webcam,3,58.0,10,156.6,5
+ORD-10838,2025-08-28,South,Store,Home,Cotton towel,1,12.5,5,11.88,1
+ORD-10839,2025-08-28,North,Phone,Books,Notebook set,1,8.9,0,8.9,3
+ORD-10840,2025-08-28,South,Phone,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-10841,2025-08-28,North,Online,Home,Throw pillow,2,21.0,0,42.0,5
+ORD-10842,2025-08-28,South,Online,Electronics,Wireless headphones,3,79.0,15,201.45,3
+ORD-10843,2025-08-29,West,Store,Sports,Jump rope,1,11.0,5,10.45,5
+ORD-10844,2025-08-29,South,Store,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10845,2025-08-30,South,Store,Sports,Running belt,1,18.5,10,16.65,4
+ORD-10846,2025-08-30,West,Online,Home,Throw pillow,1,21.0,10,18.9,5
+ORD-10847,2025-08-30,North,Online,Home,Throw pillow,3,21.0,15,53.55,2
+ORD-10848,2025-08-30,East,Online,Home,Wall clock,1,27.4,0,27.4,3
+ORD-10849,2025-08-30,North,Store,Books,Cookbook,2,24.0,10,43.2,4
+ORD-10850,2025-08-30,South,Online,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-10851,2025-08-31,South,Phone,Home,Ceramic mug,1,9.8,0,9.8,
+ORD-10852,2025-08-31,North,Online,Sports,Jump rope,1,11.0,10,9.9,5
+ORD-10853,2025-08-31,North,Phone,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-10854,2025-08-31,East,Online,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10855,2025-08-31,North,Online,Home,Throw pillow,2,21.0,0,42.0,5
+ORD-10856,2025-08-31,West,Online,Home,Throw pillow,1,21.0,15,17.85,4
+ORD-10857,2025-09-01,East,Online,Electronics,Wireless headphones,1,79.0,20,63.2,5
+ORD-10858,2025-09-02,North,Store,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-10859,2025-09-02,South,Store,Electronics,Desk lamp,4,34.5,0,138.0,4
+ORD-10860,2025-09-02,North,Store,Home,Cotton towel,72,12.5,0,900.0,
+ORD-10861,2025-09-02,North,Store,Sports,Jump rope,3,11.0,15,28.05,5
+ORD-10862,2025-09-02,North,Online,Home,Wall clock,1,27.4,0,27.4,4
+ORD-10863,2025-09-03,North,Online,Home,Wall clock,3,27.4,15,69.87,3
+ORD-10864,2025-09-03,East,Online,Sports,Running belt,1,18.5,0,18.5,4
+ORD-10865,2025-09-03,East,Online,Home,Cotton towel,5,12.5,0,62.5,5
+ORD-10866,2025-09-03,West,Online,Home,Throw pillow,1,21.0,0,21.0,5
+ORD-10867,2025-09-03,East,Online,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-10868,2025-09-04,West,Store,Electronics,Smart plug,3,19.9,0,59.7,5
+ORD-10869,2025-09-04,West,Online,Electronics,Smart plug,2,19.9,0,39.8,4
+ORD-10870,2025-09-04,North,Store,Home,Throw pillow,1,21.0,0,21.0,5
+ORD-10871,2025-09-05,,Online,Sports,Water bottle,4,14.9,0,59.6,5
+ORD-10872,2025-09-05,North,Store,Sports,Jump rope,1,11.0,0,11.0,4
+ORD-10873,2025-09-05,West,Store,Electronics,Desk lamp,1,34.5,0,34.5,3
+ORD-10874,2025-09-05,West,Online,Sports,Running belt,2,18.5,20,29.6,5
+ORD-10875,2025-09-05,West,Online,Sports,Running belt,1,18.5,5,17.57,4
+ORD-10876,2025-09-06,South,Phone,Home,Wall clock,3,27.4,5,78.09,4
+ORD-10877,2025-09-06,West,Online,Electronics,Desk lamp,4,34.5,15,117.3,4
+ORD-10878,2025-09-06,South,Online,Home,Throw pillow,1,21.0,0,21.0,
+ORD-10879,2025-09-06,South,Phone,Books,Cookbook,1,24.0,0,24.0,4
+ORD-10880,2025-09-06,North,Store,Home,Wall clock,1,27.4,15,23.29,5
+ORD-10881,2025-09-07,West,Store,Home,Cotton towel,3,12.5,0,37.5,2
+ORD-10882,2025-09-07,east ,Online,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-10883,2025-09-07,West,Phone,Electronics,Wireless headphones,3,79.0,0,237.0,3
+ORD-10884,2025-09-07,South,Online,Sports,Running belt,1,18.5,0,18.5,5
+ORD-10885,2025-09-08,South,Store,Home,Throw pillow,1,21.0,0,21.0,1
+ORD-10886,2025-09-08,North,Online,Electronics,Wireless headphones,1,79.0,5,75.05,2
+ORD-10887,2025-09-08,East,Online,Books,Notebook set,2,8.9,0,17.8,5
+ORD-10888,2025-09-08,North,Phone,Books,Travel guide,1,17.5,0,17.5,5
+ORD-10889,2025-09-08,North,Store,Home,Ceramic mug,2,9.8,0,19.6,4
+ORD-10890,2025-09-09,South,N/A,Sports,Running belt,1,18.5,5,17.57,4
+ORD-10891,2025-09-09,North,Store,Sports,Yoga mat,2,25.0,10,45.0,4
+ORD-10892,2025-09-09,East,Online,Electronics,Wireless headphones,2,79.0,0,158.0,4
+ORD-10893,2025-09-09,South,Online,Sports,Yoga mat,1,25.0,10,22.5,4
+ORD-10894,2025-09-09,North,Online,Sports,Running belt,1,18.5,5,17.57,5
+ORD-10895,2025-09-10,East,Online,Sports,Water bottle,2,14.9,0,29.8,5
+ORD-10896,2025-09-10,South,Store,Books,Travel guide,1,17.5,0,17.5,4
+ORD-10897,2025-09-10,South,Store,Books,Cookbook,1,24.0,0,24.0,5
+ORD-10898,2025-09-10,North,Online,Books,Travel guide,3,17.5,5,49.88,4
+ORD-10899,2025-09-11,North,Online,Sports,Running belt,1,18.5,0,18.5,4
+ORD-10900,2025-09-11,North,Phone,Home,Ceramic mug,4,9.8,15,33.32,5
+ORD-10901,2025-09-11,North,Online,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-10902,2025-09-11,South,Online,Electronics,Smart plug,2,19.9,0,39.8,4
+ORD-10903,2025-09-12,West,Online,Sports,Running belt,1,18.5,15,15.72,5
+ORD-10904,2025-09-12,North,Online,Electronics,Webcam,2,58.0,0,116.0,4
+ORD-10905,2025-09-12,North,Online,Electronics,Smart plug,2,19.9,10,35.82,4
+ORD-10906,2025-09-12,South,Online,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-10907,2025-09-12,North,Phone,Home,Cotton towel,1,12.5,10,11.25,4
+ORD-10908,2025-09-13,East,Online,Books,Travel guide,1,17.5,0,17.5,3
+ORD-10909,2025-09-13,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-10910,2025-09-13,South,Online,Sports,Water bottle,4,14.9,15,50.66,5
+ORD-10911,2025-09-13,South,Store,Books,Notebook set,1,8.9,0,8.9,
+ORD-10912,2025-09-14,North,Store,Sports,Yoga mat,2,25.0,0,50.0,4
+ORD-10913,2025-09-14,North,Store,Home,Throw pillow,2,21.0,0,42.0,5
+ORD-10914,2025-09-14,South,Online,Books,Travel guide,1,17.5,5,16.62,5
+ORD-10915,2025-09-14,South,Online,Home,Throw pillow,1,21.0,5,19.95,4
+ORD-10916,2025-09-14,South,Phone,Sports,Yoga mat,4,25.0,0,100.0,3
+ORD-10917,2025-09-14,North,Store,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-10918,2025-09-14,East,Store,Books,Notebook set,3,8.9,15,22.7,2
+ORD-10919,2025-09-15,West,Online,Electronics,Wireless headphones,3,79.0,5,225.15,3
+ORD-10920,2025-09-15,South,Online,Electronics,Smart plug,3,19.9,0,59.7,5
+ORD-10921,2025-09-15,South,Store,Electronics,Wireless headphones,1,79.0,5,75.05,1
+ORD-10922,2025-09-15,West,Store,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-10923,2025-09-15,East,Online,Sports,Jump rope,4,11.0,0,44.0,1
+ORD-10924,2025-09-16,North,Online,Sports,Yoga mat,1,25.0,0,25.0,4
+ORD-10925,2025-09-16,East,Online,Sports,Jump rope,3,11.0,0,33.0,5
+ORD-10926,2025-09-16,South,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10926,2025-09-16,South,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-10927,2025-09-16,West,Online,Home,Cotton towel,2,12.5,10,22.5,5
+ORD-10928,2025-09-16,West,Online,Home,Cotton towel,2,12.5,0,25.0,5
+ORD-10929,2025-09-17,East,Phone,Sports,Water bottle,1,14.9,5,14.15,5
+ORD-10930,2025-09-17,South,Online,Books,Notebook set,1,8.9,0,8.9,2
+ORD-10931,2025-09-17,South,Online,Home,Throw pillow,3,21.0,0,63.0,4
+ORD-10932,2025-09-18,North,Online,Books,Travel guide,2,17.5,0,35.0,4
+ORD-10933,2025-09-18,West,Online,Electronics,Smart plug,1,19.9,0,19.9,5
+ORD-10934,2025-09-18,East,Store,Home,Ceramic mug,1,9.8,10,8.82,5
+ORD-10935,2025-09-18,East,Store,Sports,Yoga mat,5,25.0,10,112.5,4
+ORD-10936,2025-09-19,North,Online,Home,Ceramic mug,4,9.8,0,39.2,4
+ORD-10937,2025-09-19,South,Online,Books,Travel guide,1,17.5,0,17.5,5
+ORD-10938,2025-09-19,West,Store,Home,Cotton towel,2,12.5,0,25.0,4
+ORD-10939,2025-09-20,East,Phone,Books,Cookbook,1,24.0,5,22.8,4
+ORD-10940,2025-09-20,South,Store,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-10941,2025-09-21,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-10942,2025-09-21,South,Online,Electronics,Smart plug,1,19.9,10,17.91,3
+ORD-10943,2025-09-21,East,Phone,Sports,Water bottle,2,14.9,20,23.84,5
+ORD-10944,2025-09-21,North,Online,Home,Throw pillow,4,21.0,0,84.0,5
+ORD-10945,2025-09-22,South,Online,Electronics,Desk lamp,2,34.5,15,58.65,4
+ORD-10946,2025-09-22,North,Phone,Books,Notebook set,4,8.9,20,28.48,5
+ORD-10947,2025-09-22,South,Online,Electronics,Webcam,2,58.0,0,116.0,4
+ORD-10948,2025-09-23,South,Phone,Home,Throw pillow,3,21.0,0,63.0,
+ORD-10949,2025-09-23,South,Online,Home,Ceramic mug,3,9.8,0,29.4,3
+ORD-10950,2025-09-23,East,Online,Home,Cotton towel,1,12.5,0,12.5,5
+ORD-10951,2025-09-24,East,Store,Books,Cookbook,1,24.0,0,24.0,2
+ORD-10952,2025-09-24,South,Store,Home,Cotton towel,1,12.5,0,12.5,5
+ORD-10953,2025-09-25,West,Online,Electronics,Smart plug,3,19.9,0,59.7,4
+ORD-10954,2025-09-25,South,Online,Electronics,Wireless headphones,5,79.0,5,375.25,4
+ORD-10955,2025-09-25,South,Store,Electronics,Wireless headphones,2,79.0,0,158.0,1
+ORD-10956,2025-09-25,South,Online,Sports,Yoga mat,1,25.0,10,22.5,5
+ORD-10957,2025-09-26,West,Online,Home,Throw pillow,1,21.0,0,21.0,5
+ORD-10958,2025-09-26,West,Store,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-10959,2025-09-26,East,Online,Sports,Jump rope,1,11.0,0,11.0,5
+ORD-10960,2025-09-27,East,Online,Sports,Running belt,5,18.5,0,92.5,3
+ORD-10961,2025-09-27,East,Store,Sports,Yoga mat,1,25.0,10,22.5,5
+ORD-10962,2025-09-27,North,Online,Electronics,Webcam,1,58.0,10,52.2,3
+ORD-10963,2025-09-27,South,Online,Sports,Water bottle,1,14.9,0,14.9,5
+ORD-10964,2025-09-27,North,Store,Sports,Yoga mat,5,25.0,0,125.0,3
+ORD-10965,2025-09-27,West,Online,Books,Notebook set,2,8.9,0,17.8,5
+ORD-10966,2025-09-28,South,Online,Sports,Running belt,2,18.5,0,37.0,5
+ORD-10967,2025-09-28,East,Store,Sports,Running belt,3,18.5,0,55.5,5
+ORD-10968,2025-09-29,North,Store,Electronics,Desk lamp,1,34.5,10,31.05,5
+ORD-10969,2025-09-29,West,Online,Home,Throw pillow,1,21.0,0,21.0,3
+ORD-10970,2025-09-29,East,Store,Electronics,Smart plug,1,19.9,0,19.9,5
+ORD-10971,2025-09-29,South,Online,Electronics,Wireless headphones,1,79.0,5,75.05,4
+ORD-10972,2025-09-29,North,Phone,Electronics,Smart plug,4,19.9,0,79.6,5
+ORD-10973,2025-09-30,West,Online,Electronics,Webcam,1,58.0,5,55.1,4
+ORD-10974,2025-09-30,North,Online,Sports,Jump rope,3,11.0,0,33.0,5
+ORD-10975,2025-09-30,East,Phone,Electronics,Webcam,1,58.0,20,46.4,4
+ORD-10976,2025-09-30,West,Phone,Electronics,Wireless headphones,1,79.0,0,79.0,
+ORD-10977,2025-10-01,North,Online,Home,Wall clock,2,27.4,15,46.58,5
+ORD-10978,2025-10-01,North,Store,Books,Travel guide,1,17.5,0,17.5,3
+ORD-10979,2025-10-01,North,Online,Home,Wall clock,1,27.4,10,24.66,4
+ORD-10980,2025-10-01,South,Store,Electronics,Smart plug,4,19.9,0,79.6,1
+ORD-10981,2025-10-02,South,Online,Sports,Jump rope,1,11.0,0,11.0,3
+ORD-10982,2025-10-02,North,Store,Sports,Yoga mat,1,25.0,15,21.25,5
+ORD-10983,2025-10-02,South,Store,Electronics,Webcam,3,58.0,0,174.0,1
+ORD-10984,2025-10-03,North,Online,Sports,Jump rope,2,11.0,10,19.8,3
+ORD-10985,2025-10-03,East,Phone,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-10986,2025-10-03,North,Phone,Books,Notebook set,1,8.9,10,8.01,3
+ORD-10987,2025-10-04,South,Store,Home,Throw pillow,1,21.0,5,19.95,1
+ORD-10988,2025-10-04,North,Online,Electronics,Desk lamp,2,34.5,0,69.0,4
+ORD-10989,2025-10-04,South,Online,Books,Cookbook,1,24.0,0,24.0,5
+ORD-10990,2025-10-04,North,Online,Sports,Yoga mat,1,25.0,0,25.0,4
+ORD-10991,2025-10-05,South,Store,Home,Wall clock,2,27.4,0,54.8,4
+ORD-10992,2025-10-05,South,Online,Sports,Running belt,4,18.5,0,74.0,5
+ORD-10993,2025-10-06,West,Online,Home,Wall clock,1,27.4,20,21.92,4
+ORD-10994,2025-10-06,South,Store,Home,Throw pillow,2,21.0,0,42.0,4
+ORD-10994,2025-10-06,South,Store,Home,Throw pillow,2,21.0,0,42.0,4
+ORD-10995,2025-10-06,North,Online,Sports,Jump rope,1,11.0,15,9.35,4
+ORD-10996,2025-10-06,East,Online,Home,Wall clock,3,27.4,5,78.09,3
+ORD-10997,2025-10-06,West,Online,Electronics,Smart plug,2,19.9,10,35.82,4
+ORD-10998,2025-10-07,North,Store,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-10999,2025-10-07,South,Store,Sports,Running belt,1,18.5,20,14.8,3
+ORD-11000,2025-10-07,South,Online,Home,Throw pillow,2,21.0,0,42.0,3
+ORD-11001,2025-10-07,North,Online,Home,Wall clock,4,27.4,15,93.16,1
+ORD-11002,2025-10-07,South,Online,Books,Cookbook,2,24.0,0,48.0,3
+ORD-11003,2025-10-08,North,Online,Home,Cotton towel,2,12.5,5,23.75,4
+ORD-11004,2025-10-08,East,Online,Electronics,Wireless headphones,2,79.0,20,126.4,2
+ORD-11005,2025-10-08,North,Store,Home,Throw pillow,2,21.0,0,42.0,4
+ORD-11006,2025-10-08,North,Online,Home,Ceramic mug,2,9.8,0,19.6,4
+ORD-11007,2025-10-08,East,Online,Sports,Jump rope,2,11.0,0,22.0,4
+ORD-11008,2025-10-09,,Online,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-11009,2025-10-09,East,Online,Books,Travel guide,1,17.5,0,17.5,4
+ORD-11010,2025-10-09,North,Store,Books,Travel guide,1,17.5,10,15.75,5
+ORD-11011,2025-10-09,South,Online,Home,Throw pillow,2,21.0,0,42.0,4
+ORD-11012,2025-10-10,north ,Online,Home,Ceramic mug,1,9.8,0,9.8,3
+ORD-11013,2025-10-10,North,Online,Home,Wall clock,3,27.4,10,73.98,4
+ORD-11014,2025-10-10,North,Store,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-11015,2025-10-10,North,Store,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-11016,2025-10-11,West,Store,Home,Throw pillow,3,21.0,0,63.0,5
+ORD-11017,2025-10-11,South,Store,Electronics,Webcam,3,58.0,10,156.6,4
+ORD-11018,2025-10-11,East,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-11019,2025-10-11,East,Phone,Electronics,Smart plug,1,19.9,20,15.92,4
+ORD-11020,2025-10-12,West,Online,Sports,Water bottle,1,14.9,0,14.9,2
+ORD-11021,2025-10-12,East,Phone,Home,Cotton towel,3,12.5,0,37.5,5
+ORD-11022,2025-10-12,West,Store,Home,Wall clock,4,27.4,5,104.12,5
+ORD-11023,2025-10-12,North,Phone,Electronics,Desk lamp,1,34.5,0,34.5,3
+ORD-11024,2025-10-13,West,Online,Electronics,Webcam,4,58.0,0,232.0,5
+ORD-11025,2025-10-13,South,Online,Sports,Running belt,1,18.5,10,16.65,5
+ORD-11026,2025-10-14,North,Store,Electronics,Desk lamp,3,34.5,10,93.15,4
+ORD-11027,2025-10-14,South,Store,Sports,Yoga mat,1,25.0,5,23.75,2
+ORD-11028,2025-10-14,North,Phone,Sports,Running belt,2,18.5,0,37.0,4
+ORD-11029,2025-10-14,North,Store,Home,Throw pillow,1,21.0,15,17.85,3
+ORD-11030,2025-10-14,South,Online,Sports,Running belt,4,18.5,15,62.9,
+ORD-11031,2025-10-15,South,Online,Sports,Yoga mat,1,25.0,5,23.75,4
+ORD-11032,2025-10-15,East,Online,Home,Ceramic mug,2,9.8,5,18.62,4
+ORD-11033,2025-10-15,North,Phone,Sports,Yoga mat,1,25.0,0,25.0,5
+ORD-11034,2025-10-15,West,Online,Books,Notebook set,1,8.9,5,8.46,3
+ORD-11035,2025-10-15,North,Online,Electronics,Wireless headphones,4,79.0,5,300.2,4
+ORD-11036,2025-10-15,West,Online,Home,Throw pillow,1,21.0,10,18.9,5
+ORD-11037,2025-10-16,South,Online,Home,Wall clock,1,27.4,0,27.4,5
+ORD-11038,2025-10-16,North,Online,Books,Cookbook,1,24.0,0,24.0,5
+ORD-11039,2025-10-16,North,Store,Home,Wall clock,2,27.4,0,54.8,4
+ORD-11040,2025-10-16,East,Store,Sports,Jump rope,1,11.0,10,9.9,5
+ORD-11041,2025-10-17,West,Phone,Home,Throw pillow,1,21.0,0,21.0,2
+ORD-11042,2025-10-17,North,Online,Electronics,Webcam,1,58.0,15,49.3,4
+ORD-11043,2025-10-17,North,Online,Home,Cotton towel,4,12.5,0,50.0,
+ORD-11044,2025-10-17,North,Online,Electronics,Desk lamp,5,34.5,0,172.5,5
+ORD-11045,2025-10-17,East,Store,Electronics,Webcam,1,58.0,10,52.2,4
+ORD-11046,2025-10-18,West,Store,Sports,Water bottle,1,14.9,15,12.66,5
+ORD-11047,2025-10-18,East,Phone,Sports,Yoga mat,2,25.0,0,50.0,1
+ORD-11048,2025-10-18,North,Online,Electronics,Desk lamp,5,34.5,0,172.5,5
+ORD-11049,2025-10-19,North,Online,Sports,Jump rope,1,11.0,0,11.0,3
+ORD-11050,2025-10-19,North,Online,Electronics,Smart plug,1,19.9,15,16.91,5
+ORD-11051,2025-10-19,South,Online,Electronics,Wireless headphones,1,79.0,15,67.15,4
+ORD-11052,2025-10-19,South,Online,Home,Cotton towel,2,12.5,10,22.5,2
+ORD-11053,2025-10-20,West,Online,Electronics,Desk lamp,1,34.5,10,31.05,5
+ORD-11054,2025-10-20,South,Online,Home,Throw pillow,2,21.0,0,42.0,5
+ORD-11055,2025-10-20,West,Online,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-11056,2025-10-20,East,Online,Sports,Running belt,4,18.5,0,74.0,5
+ORD-11057,2025-10-20,East,Online,Sports,Water bottle,4,14.9,10,53.64,5
+ORD-11058,2025-10-21,South,Online,Home,Cotton towel,1,12.5,0,12.5,5
+ORD-11059,2025-10-21,North,Online,Sports,Jump rope,2,11.0,0,22.0,5
+ORD-11060,2025-10-21,West,Store,Electronics,Smart plug,1,19.9,10,17.91,2
+ORD-11061,2025-10-21,North,Store,Electronics,Desk lamp,1,34.5,10,31.05,5
+ORD-11062,2025-10-21,South,Online,Home,Throw pillow,1,21.0,15,17.85,3
+ORD-11063,2025-10-22,North,Online,Home,Cotton towel,1,12.5,5,11.88,4
+ORD-11064,2025-10-22,North,Online,Sports,Water bottle,3,14.9,0,44.7,4
+ORD-11065,2025-10-22,East,Online,Electronics,Wireless headphones,2,79.0,0,158.0,5
+ORD-11066,2025-10-22,South,Online,Home,Throw pillow,1,21.0,0,21.0,4
+ORD-11067,2025-10-23,East,Online,Books,Travel guide,1,17.5,10,15.75,4
+ORD-11068,2025-10-23,South,Online,Home,Cotton towel,2,12.5,15,21.25,5
+ORD-11069,2025-10-23,West,Online,Home,Throw pillow,3,21.0,0,63.0,4
+ORD-11070,2025-10-23,South,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-11071,2025-10-23,East,Online,Home,Wall clock,3,27.4,0,82.2,4
+ORD-11072,2025-10-24,North,Online,Sports,Running belt,1,18.5,0,18.5,4
+ORD-11073,2025-10-24,North,Online,Books,Cookbook,4,24.0,0,96.0,4
+ORD-11074,2025-10-24,East,Online,Electronics,Smart plug,1,19.9,0,19.9,3
+ORD-11075,2025-10-24,North,Online,Electronics,Webcam,2,58.0,10,104.4,1
+ORD-11076,2025-10-25,North,Store,Sports,Water bottle,1,14.9,15,12.66,5
+ORD-11077,2025-10-25,South,Online,Electronics,Desk lamp,1,34.5,5,32.77,2
+ORD-11078,2025-10-25,South,Online,Home,Ceramic mug,2,9.8,0,19.6,3
+ORD-11079,2025-10-25,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-11080,2025-10-25,South,Store,Home,Ceramic mug,1,9.8,5,9.31,2
+ORD-11081,2025-10-26,North,Online,Electronics,Smart plug,1,19.9,10,17.91,3
+ORD-11082,2025-10-26,West,Online,Home,Wall clock,1,27.4,0,27.4,4
+ORD-11083,2025-10-26,East,Online,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-11084,2025-10-26,North,Phone,Books,Cookbook,1,24.0,15,20.4,4
+ORD-11085,2025-10-26,North,Store,Home,Wall clock,1,27.4,0,27.4,4
+ORD-11086,2025-10-27,South,Online,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-11087,2025-10-27,South,Online,Electronics,Desk lamp,4,34.5,0,138.0,5
+ORD-11088,2025-10-27,North,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-11089,2025-10-27,North,Store,Sports,Jump rope,2,11.0,0,22.0,4
+ORD-11090,2025-10-28,North,Online,Sports,Yoga mat,2,25.0,20,40.0,3
+ORD-11091,2025-10-28,East,Store,Electronics,Webcam,5,58.0,5,275.5,5
+ORD-11092,2025-10-28,North,Phone,Home,Ceramic mug,1,9.8,5,9.31,4
+ORD-11093,2025-10-28,South,Phone,Books,Travel guide,1,17.5,0,17.5,4
+ORD-11094,2025-10-29,East,Online,Books,Cookbook,1,24.0,15,20.4,4
+ORD-11095,2025-10-29,East,Store,Electronics,Smart plug,2,19.9,5,37.81,4
+ORD-11096,2025-10-29,West,Online,Home,Wall clock,1,27.4,0,27.4,5
+ORD-11097,2025-10-29,North,Online,Electronics,Desk lamp,1,34.5,15,29.32,5
+ORD-11098,2025-10-29,East,Online,Books,Notebook set,1,8.9,0,8.9,2
+ORD-11099,2025-10-29,south ,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-11100,2025-10-30,North,Store,Home,Wall clock,2,27.4,0,54.8,4
+ORD-11101,2025-10-30,West,N/A,Electronics,Wireless headphones,1,79.0,10,71.1,5
+ORD-11102,2025-10-30,East,Store,Home,Ceramic mug,1,9.8,5,9.31,3
+ORD-11103,2025-10-31,East,Online,Sports,Jump rope,2,11.0,0,22.0,3
+ORD-11104,2025-10-31,North,Store,Books,Travel guide,3,17.5,0,52.5,3
+ORD-11105,2025-10-31,East,Online,Electronics,Desk lamp,2,34.5,5,65.55,5
+ORD-11106,2025-10-31,South,Online,Electronics,Wireless headphones,2,79.0,0,158.0,4
+ORD-11107,2025-10-31,East,Online,Home,Throw pillow,2,21.0,0,42.0,1
+ORD-11108,2025-10-31,East,Store,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-11109,2025-10-31,East,Phone,Electronics,Wireless headphones,1,79.0,20,63.2,4
+ORD-11110,2025-11-01,East,Online,Sports,Jump rope,3,11.0,0,33.0,5
+ORD-11111,2025-11-01,North,Online,Electronics,Smart plug,1,19.9,0,19.9,5
+ORD-11112,2025-11-01,North,Online,Electronics,Webcam,2,58.0,5,110.2,5
+ORD-11113,2025-11-01,South,Online,Home,Throw pillow,2,21.0,10,37.8,4
+ORD-11114,2025-11-01,North,Online,Sports,Yoga mat,1,25.0,0,25.0,3
+ORD-11115,2025-11-01,West,Online,Electronics,Webcam,1,58.0,5,55.1,5
+ORD-11116,2025-11-02,East,Store,Sports,Water bottle,4,14.9,10,53.64,5
+ORD-11117,2025-11-02,North,Store,Home,Wall clock,1,27.4,0,27.4,4
+ORD-11118,2025-11-02,South,Online,Electronics,Smart plug,1,19.9,20,15.92,4
+ORD-11119,2025-11-02,East,Phone,Sports,Yoga mat,2,25.0,0,50.0,4
+ORD-11120,2025-11-02,North,Online,Electronics,Smart plug,1,19.9,15,16.91,4
+ORD-11121,2025-11-03,East,Online,Home,Cotton towel,3,12.5,0,37.5,5
+ORD-11122,2025-11-03,South,Online,Home,Cotton towel,1,12.5,0,12.5,3
+ORD-11123,2025-11-03,South,Online,Books,Travel guide,2,17.5,0,35.0,5
+ORD-11124,2025-11-03,West,Online,Electronics,Smart plug,1,19.9,0,19.9,
+ORD-11125,2025-11-03,North,Phone,Sports,Running belt,3,18.5,0,55.5,4
+ORD-11126,2025-11-03,South,Phone,Sports,Jump rope,2,11.0,15,18.7,3
+ORD-11127,2025-11-03,South,Phone,Books,Cookbook,3,24.0,10,64.8,4
+ORD-11128,2025-11-04,North,Online,Books,Cookbook,1,24.0,0,24.0,3
+ORD-11129,2025-11-04,North,Phone,Electronics,Wireless headphones,3,79.0,0,237.0,4
+ORD-11130,2025-11-04,North,Online,Books,Travel guide,2,17.5,0,35.0,5
+ORD-11131,2025-11-04,South,Online,Books,Travel guide,1,17.5,0,17.5,5
+ORD-11132,2025-11-04,South,Online,Sports,Running belt,1,18.5,0,18.5,5
+ORD-11133,2025-11-04,North,Phone,Sports,Water bottle,1,14.9,0,14.9,3
+ORD-11134,2025-11-05,North,Store,Home,Throw pillow,2,21.0,0,42.0,5
+ORD-11135,2025-11-05,North,Online,Home,Cotton towel,2,12.5,10,22.5,3
+ORD-11136,2025-11-05,North,Online,Home,Wall clock,1,27.4,0,27.4,5
+ORD-11137,2025-11-05,North,Phone,Home,Throw pillow,1,21.0,0,21.0,4
+ORD-11138,2025-11-05,South,Online,Electronics,Desk lamp,2,34.5,20,55.2,4
+ORD-11139,2025-11-05,North,Store,Electronics,Smart plug,1,19.9,10,17.91,3
+ORD-11140,2025-11-06,North,Store,Electronics,Webcam,4,58.0,10,208.8,3
+ORD-11141,2025-11-06,North,Store,Electronics,Desk lamp,1,34.5,20,27.6,2
+ORD-11142,2025-11-06,East,Store,Home,Ceramic mug,1,9.8,0,9.8,5
+ORD-11143,2025-11-06,South,Online,Home,Throw pillow,1,21.0,0,21.0,5
+ORD-11144,2025-11-07,South,Online,Sports,Running belt,1,18.5,0,18.5,4
+ORD-11145,2025-11-07,West,Online,Electronics,Webcam,3,58.0,15,147.9,5
+ORD-11146,2025-11-07,East,Online,Sports,Running belt,3,18.5,0,55.5,5
+ORD-11147,2025-11-07,West,Online,Sports,Running belt,1,18.5,15,15.72,3
+ORD-11148,2025-11-07,West,Online,Home,Cotton towel,2,12.5,0,25.0,4
+ORD-11149,2025-11-07,South,Online,Electronics,Wireless headphones,1,79.0,5,75.05,5
+ORD-11150,2025-11-08,South,Store,Books,Notebook set,2,8.9,10,16.02,4
+ORD-11151,2025-11-08,North,Online,Electronics,Smart plug,1,19.9,0,19.9,5
+ORD-11152,2025-11-08,South,Online,Home,Wall clock,1,27.4,5,26.03,4
+ORD-11153,2025-11-08,South,Online,Electronics,Smart plug,1,19.9,0,19.9,
+ORD-11154,2025-11-08,South,Online,Books,Travel guide,1,17.5,0,17.5,5
+ORD-11155,2025-11-08,East,Online,Home,Wall clock,1,27.4,0,27.4,4
+ORD-11156,2025-11-08,North,Online,Electronics,Wireless headphones,1,79.0,5,75.05,5
+ORD-11157,2025-11-08,South,Online,Home,Wall clock,3,27.4,0,82.2,3
+ORD-11158,2025-11-09,,Store,Electronics,Wireless headphones,3,79.0,10,213.3,4
+ORD-11159,2025-11-09,West,Online,Electronics,Webcam,1,58.0,0,58.0,3
+ORD-11160,2025-11-09,North,Online,Sports,Water bottle,2,14.9,0,29.8,4
+ORD-11161,2025-11-09,North,Online,Home,Ceramic mug,1,9.8,5,9.31,5
+ORD-11162,2025-11-09,East,Online,Home,Wall clock,4,27.4,0,109.6,4
+ORD-11163,2025-11-09,North,Phone,Home,Wall clock,1,27.4,10,24.66,5
+ORD-11164,2025-11-09,West,Online,Books,Notebook set,2,8.9,15,15.13,4
+ORD-11165,2025-11-10,South,Online,Sports,Yoga mat,2,25.0,5,47.5,
+ORD-11166,2025-11-10,South,Online,Home,Wall clock,1,27.4,15,23.29,5
+ORD-11167,2025-11-10,South,Store,Home,Cotton towel,2,12.5,0,25.0,4
+ORD-11168,2025-11-10,South,Online,Books,Travel guide,4,17.5,0,70.0,3
+ORD-11169,2025-11-10,South,Phone,Electronics,Wireless headphones,2,79.0,0,158.0,3
+ORD-11170,2025-11-10,North,Online,Electronics,Desk lamp,4,34.5,15,117.3,4
+ORD-11171,2025-11-11,East,Online,Home,Wall clock,3,27.4,0,82.2,4
+ORD-11171,2025-11-11,East,Online,Home,Wall clock,3,27.4,0,82.2,4
+ORD-11172,2025-11-11,East,Online,Electronics,Wireless headphones,3,79.0,0,237.0,3
+ORD-11173,2025-11-11,,Store,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-11174,2025-11-11,South,Online,Sports,Water bottle,4,14.9,0,59.6,5
+ORD-11175,2025-11-11,,Store,Sports,Jump rope,1,11.0,0,11.0,5
+ORD-11176,2025-11-11,North,Phone,Home,Ceramic mug,1,9.8,0,9.8,3
+ORD-11177,2025-11-12,West,Online,Electronics,Webcam,4,58.0,0,232.0,4
+ORD-11178,2025-11-12,North,Online,Sports,Yoga mat,4,25.0,20,80.0,4
+ORD-11179,2025-11-12,North,Store,Electronics,Desk lamp,5,34.5,5,163.88,5
+ORD-11180,2025-11-12,East,Online,Home,Ceramic mug,1,9.8,10,8.82,2
+ORD-11181,2025-11-12,North,Phone,Books,Cookbook,2,24.0,0,48.0,4
+ORD-11182,2025-11-13,West,Online,Electronics,Desk lamp,2,34.5,0,69.0,5
+ORD-11183,2025-11-13,South,Online,Sports,Jump rope,5,11.0,15,46.75,4
+ORD-11184,2025-11-13,West,Online,Books,Notebook set,1,8.9,0,8.9,4
+ORD-11185,2025-11-13,West,Online,Sports,Jump rope,1,11.0,15,9.35,3
+ORD-11186,2025-11-13,North,Online,Books,Travel guide,2,17.5,0,35.0,4
+ORD-11187,2025-11-13,south ,Online,Sports,Running belt,1,18.5,0,18.5,5
+ORD-11188,2025-11-13,South,Store,Home,Cotton towel,3,12.5,0,37.5,5
+ORD-11189,2025-11-14,South,Online,Home,Cotton towel,4,12.5,0,50.0,4
+ORD-11190,2025-11-14,North,Store,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-11191,2025-11-14,North,Online,Sports,Running belt,1,18.5,0,18.5,5
+ORD-11192,2025-11-14,West,Online,Sports,Jump rope,1,11.0,0,11.0,3
+ORD-11193,2025-11-14,South,Online,Home,Ceramic mug,3,9.8,5,27.93,1
+ORD-11194,2025-11-14,East,Store,Sports,Yoga mat,1,25.0,10,22.5,3
+ORD-11195,2025-11-14,South,Store,Home,Throw pillow,1,21.0,0,21.0,3
+ORD-11196,2025-11-14,North,Online,Sports,Running belt,1,18.5,0,18.5,4
+ORD-11197,2025-11-14,North,Online,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-11198,2025-11-14,North,N/A,Home,Throw pillow,1,21.0,0,21.0,4
+ORD-11199,2025-11-15,East,Online,Books,Cookbook,2,24.0,0,48.0,
+ORD-11200,2025-11-15,West,Online,Sports,Running belt,1,18.5,15,15.72,4
+ORD-11201,2025-11-15,north ,Online,Electronics,Desk lamp,2,34.5,0,69.0,3
+ORD-11202,2025-11-15,North,Online,Home,Wall clock,1,27.4,0,27.4,
+ORD-11203,2025-11-15,North,Online,Books,Cookbook,1,24.0,0,24.0,5
+ORD-11204,2025-11-15,West,Online,Electronics,Wireless headphones,1,79.0,20,63.2,2
+ORD-11205,2025-11-16,East,Online,Electronics,Desk lamp,2,34.5,0,69.0,4
+ORD-11206,2025-11-16,North,Online,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-11207,2025-11-16,East,Online,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-11208,2025-11-16,North,Online,Home,Throw pillow,3,21.0,0,63.0,4
+ORD-11209,2025-11-16,East,Online,Home,Ceramic mug,2,9.8,0,19.6,5
+ORD-11210,2025-11-16,West,Store,Sports,Water bottle,3,14.9,0,44.7,1
+ORD-11211,2025-11-16,North,Online,Books,Notebook set,1,8.9,5,8.46,4
+ORD-11212,2025-11-17,North,Store,Home,Throw pillow,1,21.0,5,19.95,2
+ORD-11213,2025-11-17,North,Phone,Sports,Running belt,2,18.5,20,29.6,2
+ORD-11214,2025-11-17,West,Online,Electronics,Desk lamp,1,34.5,20,27.6,4
+ORD-11215,2025-11-17,south ,Online,Home,Throw pillow,2,21.0,15,35.7,3
+ORD-11216,2025-11-17,North,Online,Home,Ceramic mug,4,9.8,0,39.2,4
+ORD-11217,2025-11-17,South,Store,Electronics,Desk lamp,1,34.5,5,32.77,5
+ORD-11218,2025-11-17,East,Online,Books,Travel guide,1,17.5,10,15.75,4
+ORD-11219,2025-11-18,East,Phone,Sports,Yoga mat,1,25.0,0,25.0,5
+ORD-11220,2025-11-18,North,Online,Sports,Water bottle,2,14.9,5,28.31,1
+ORD-11221,2025-11-18,West,Store,Books,Cookbook,1,24.0,0,24.0,4
+ORD-11222,2025-11-18,North,Online,Electronics,Desk lamp,1,34.5,15,29.32,3
+ORD-11223,2025-11-19,East,Online,Books,Cookbook,1,24.0,0,24.0,5
+ORD-11224,2025-11-19,East,Store,Sports,Water bottle,2,14.9,0,29.8,5
+ORD-11225,2025-11-19,South,Phone,Electronics,Desk lamp,5,34.5,15,146.62,4
+ORD-11226,2025-11-19,East,Store,Books,Cookbook,1,24.0,0,24.0,3
+ORD-11227,2025-11-19,East,Store,Sports,Jump rope,3,11.0,20,26.4,4
+ORD-11228,2025-11-19,East,Online,Home,Throw pillow,3,21.0,10,56.7,4
+ORD-11229,2025-11-20,East,Online,Books,Notebook set,1,8.9,10,8.01,5
+ORD-11230,2025-11-20,South,Online,Sports,Yoga mat,1,25.0,0,25.0,5
+ORD-11231,2025-11-20,,Online,Sports,Running belt,1,18.5,20,14.8,3
+ORD-11232,2025-11-20,East,Store,Electronics,Desk lamp,2,34.5,10,62.1,3
+ORD-11233,2025-11-21,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-11234,2025-11-21,East,Store,Books,Notebook set,1,8.9,0,8.9,5
+ORD-11235,2025-11-21,East,Store,Sports,Jump rope,1,11.0,15,9.35,4
+ORD-11236,2025-11-21,North,Store,Sports,Jump rope,1,11.0,0,11.0,2
+ORD-11237,2025-11-21,West,Store,Sports,Water bottle,1,14.9,0,14.9,5
+ORD-11238,2025-11-21,West,Online,Sports,Water bottle,1,14.9,5,14.15,5
+ORD-11239,2025-11-22,North,Online,Books,Cookbook,1,24.0,0,24.0,4
+ORD-11240,2025-11-22,North,Online,Home,Ceramic mug,1,9.8,0,9.8,2
+ORD-11241,2025-11-22,South,Online,Books,Cookbook,1,24.0,0,24.0,4
+ORD-11242,2025-11-23,West,Online,Electronics,Wireless headphones,1,79.0,0,79.0,3
+ORD-11243,2025-11-23,South,Store,Home,Cotton towel,1,12.5,5,11.88,4
+ORD-11244,2025-11-23,South,Online,Electronics,Desk lamp,1,34.5,10,31.05,2
+ORD-11245,2025-11-23,South,Online,Sports,Jump rope,2,11.0,10,19.8,5
+ORD-11246,2025-11-23,South,Store,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-11247,2025-11-23,South,Store,Sports,Water bottle,1,14.9,0,14.9,5
+ORD-11248,2025-11-24,North,Phone,Electronics,Desk lamp,1,34.5,0,34.5,5
+ORD-11249,2025-11-24,North,Online,Electronics,Smart plug,1,19.9,5,18.9,4
+ORD-11250,2025-11-24,South,Online,Books,Travel guide,3,17.5,0,52.5,3
+ORD-11251,2025-11-24,East,Store,Sports,Running belt,3,18.5,0,55.5,5
+ORD-11252,2025-11-24,North,Online,Home,Throw pillow,2,21.0,10,37.8,3
+ORD-11253,2025-11-24,North,Store,Electronics,Smart plug,1,19.9,0,19.9,
+ORD-11254,2025-11-25,North,Online,Sports,Water bottle,1,14.9,5,14.15,4
+ORD-11255,2025-11-25,North,Store,Sports,Yoga mat,1,25.0,10,22.5,4
+ORD-11256,2025-11-25,North,Online,Books,Travel guide,2,17.5,10,31.5,
+ORD-11257,2025-11-25,West,Store,Electronics,Desk lamp,1,34.5,10,31.05,4
+ORD-11258,2025-11-25,East,Online,Electronics,Smart plug,1,19.9,10,17.91,5
+ORD-11259,2025-11-26,North,Phone,Electronics,Desk lamp,3,34.5,0,103.5,4
+ORD-11260,2025-11-26,North,Store,Home,Wall clock,1,27.4,15,23.29,4
+ORD-11261,2025-11-26,South,Online,Sports,Yoga mat,2,25.0,0,50.0,
+ORD-11262,2025-11-26,North,Online,Books,Travel guide,4,17.5,5,66.5,5
+ORD-11263,2025-11-26,South,Phone,Home,Wall clock,4,27.4,10,98.64,4
+ORD-11264,2025-11-27,North,Online,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-11265,2025-11-27,South,Phone,Home,Wall clock,3,27.4,0,82.2,5
+ORD-11266,2025-11-27,East,Online,Electronics,Wireless headphones,4,79.0,15,268.6,5
+ORD-11267,2025-11-27,North,Phone,Home,Cotton towel,1,12.5,10,11.25,4
+ORD-11268,2025-11-27,North,Online,Home,Throw pillow,2,21.0,20,33.6,5
+ORD-11269,2025-11-27,North,Online,Electronics,Wireless headphones,3,79.0,10,213.3,5
+ORD-11270,2025-11-27,South,Online,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-11271,2025-11-28,North,Online,Home,Wall clock,1,27.4,0,27.4,4
+ORD-11272,2025-11-28,South,Store,Sports,Water bottle,4,14.9,0,59.6,3
+ORD-11273,2025-11-28,South,Online,Electronics,Wireless headphones,2,79.0,20,126.4,4
+ORD-11274,2025-11-28,West,Online,Electronics,Desk lamp,1,34.5,10,31.05,3
+ORD-11275,2025-11-29,South,Store,Home,Wall clock,1,27.4,15,23.29,4
+ORD-11276,2025-11-29,South,Online,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-11277,2025-11-29,North,N/A,Electronics,Wireless headphones,1,79.0,10,71.1,5
+ORD-11278,2025-11-29,South,Online,Home,Throw pillow,3,21.0,0,63.0,4
+ORD-11279,2025-11-29,South,Online,Electronics,Smart plug,3,19.9,0,59.7,5
+ORD-11280,2025-11-29,West,Online,Books,Notebook set,1,8.9,0,8.9,3
+ORD-11281,2025-11-30,West,Online,Home,Throw pillow,1,21.0,5,19.95,4
+ORD-11282,2025-11-30,East,Online,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-11283,2025-11-30,South,Phone,Home,Ceramic mug,1,9.8,0,9.8,2
+ORD-11284,2025-11-30,North,Phone,Books,Cookbook,1,24.0,0,24.0,1
+ORD-11285,2025-12-01,West,Store,Electronics,Wireless headphones,2,79.0,15,134.3,5
+ORD-11286,2025-12-01,North,Online,Electronics,Desk lamp,4,34.5,5,131.1,3
+ORD-11287,2025-12-01,North,Store,Electronics,Wireless headphones,1,79.0,0,79.0,
+ORD-11288,2025-12-01,South,Phone,Sports,Jump rope,2,11.0,0,22.0,4
+ORD-11289,2025-12-01,North,Online,Electronics,Desk lamp,1,34.5,0,34.5,4
+ORD-11290,2025-12-01,West,Online,Electronics,Smart plug,1,19.9,0,19.9,
+ORD-11291,2025-12-01,East,Online,Electronics,Desk lamp,2,34.5,0,69.0,5
+ORD-11292,2025-12-02,North,Online,Electronics,Wireless headphones,2,79.0,0,158.0,4
+ORD-11293,2025-12-02,North,Store,Sports,Yoga mat,2,25.0,0,50.0,4
+ORD-11294,2025-12-02,North,Store,Electronics,Wireless headphones,1,79.0,5,75.05,5
+ORD-11295,2025-12-02,West,Online,Electronics,Webcam,2,58.0,10,104.4,3
+ORD-11296,2025-12-02,East,Online,Sports,Water bottle,1,14.9,15,12.66,5
+ORD-11297,2025-12-03,West,Store,Home,Cotton towel,2,12.5,5,23.75,4
+ORD-11298,2025-12-03,North,Online,Home,Throw pillow,4,21.0,0,84.0,2
+ORD-11299,2025-12-03,North,Online,Home,Cotton towel,1,12.5,5,11.88,5
+ORD-11300,2025-12-03,East,Store,Electronics,Desk lamp,1,34.5,10,31.05,4
+ORD-11301,2025-12-03,West,Online,Home,Wall clock,3,27.4,10,73.98,
+ORD-11302,2025-12-03,North,Phone,Sports,Water bottle,1,14.9,0,14.9,5
+ORD-11303,2025-12-04,North,Online,Electronics,Smart plug,1,19.9,10,17.91,4
+ORD-11304,2025-12-04,West,Online,Sports,Yoga mat,2,25.0,10,45.0,4
+ORD-11305,2025-12-04,,Store,Home,Wall clock,2,27.4,0,54.8,3
+ORD-11306,2025-12-04,East,Online,Sports,Yoga mat,2,25.0,0,50.0,4
+ORD-11307,2025-12-04,East,Online,Electronics,Wireless headphones,4,79.0,0,316.0,5
+ORD-11308,2025-12-05,South,Online,Sports,Yoga mat,5,25.0,0,125.0,4
+ORD-11309,2025-12-05,North,Phone,Sports,Water bottle,1,14.9,0,14.9,4
+ORD-11310,2025-12-05,West,Online,Sports,Yoga mat,1,25.0,0,25.0,4
+ORD-11311,2025-12-05,,Online,Sports,Running belt,1,18.5,15,15.72,4
+ORD-11312,2025-12-05,South,Online,Home,Throw pillow,3,21.0,20,50.4,4
+ORD-11313,2025-12-05,North,Store,Sports,Water bottle,2,14.9,5,28.31,4
+ORD-11314,2025-12-06,East,Online,Home,Wall clock,1,27.4,5,26.03,4
+ORD-11315,2025-12-06,South,Online,Electronics,Smart plug,1,19.9,5,18.9,3
+ORD-11316,2025-12-06,South,Online,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-11317,2025-12-06,East,Online,Books,Travel guide,3,17.5,0,52.5,4
+ORD-11318,2025-12-06,North,Phone,Electronics,Smart plug,4,19.9,5,75.62,4
+ORD-11319,2025-12-06,West,Store,Books,Notebook set,1,8.9,0,8.9,4
+ORD-11320,2025-12-06,South,Online,Home,Throw pillow,2,21.0,20,33.6,5
+ORD-11321,2025-12-06,North,Online,Books,Travel guide,1,17.5,15,14.88,4
+ORD-11322,2025-12-07,West,Online,Books,Cookbook,2,24.0,10,43.2,2
+ORD-11323,2025-12-07,North,Store,Electronics,Webcam,2,58.0,0,116.0,4
+ORD-11324,2025-12-07,North,Online,Books,Travel guide,1,17.5,10,15.75,5
+ORD-11325,2025-12-07,West,Store,Sports,Water bottle,3,14.9,10,40.23,5
+ORD-11326,2025-12-07,East,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-11326,2025-12-07,East,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-11327,2025-12-07,North,Phone,Home,Wall clock,1,27.4,20,21.92,4
+ORD-11328,2025-12-08,South,Online,Books,Travel guide,1,17.5,5,16.62,4
+ORD-11329,2025-12-08,West,Online,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-11330,2025-12-08,South,Online,Electronics,Smart plug,1,19.9,0,19.9,5
+ORD-11331,2025-12-08,West,Online,Electronics,Desk lamp,2,34.5,0,69.0,5
+ORD-11332,2025-12-08,North,Store,Electronics,Webcam,3,58.0,0,174.0,4
+ORD-11333,2025-12-09,North,Store,Electronics,Wireless headphones,2,79.0,0,158.0,4
+ORD-11334,2025-12-09,East,Online,Sports,Water bottle,4,14.9,0,59.6,5
+ORD-11334,2025-12-09,East,Online,Sports,Water bottle,4,14.9,0,59.6,5
+ORD-11335,2025-12-09,North,Store,Electronics,Webcam,2,58.0,15,98.6,2
+ORD-11336,2025-12-09,West,Phone,Electronics,Smart plug,4,19.9,0,79.6,4
+ORD-11337,2025-12-09,West,Online,Electronics,Wireless headphones,4,79.0,0,316.0,5
+ORD-11338,2025-12-10,North,Online,Books,Notebook set,2,8.9,15,15.13,5
+ORD-11339,2025-12-10,North,Online,Sports,Yoga mat,1,25.0,0,25.0,5
+ORD-11340,2025-12-10,South,Phone,Electronics,Smart plug,1,19.9,0,19.9,3
+ORD-11341,2025-12-10,North,Store,Electronics,Smart plug,3,19.9,0,59.7,5
+ORD-11342,2025-12-10,North,Phone,Home,Throw pillow,2,21.0,5,39.9,4
+ORD-11343,2025-12-11,South,Store,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-11344,2025-12-11,South,Online,Home,Throw pillow,4,21.0,10,75.6,4
+ORD-11345,2025-12-11,East,Phone,Home,Ceramic mug,2,9.8,0,19.6,4
+ORD-11346,2025-12-11,North,Online,Sports,Yoga mat,1,25.0,20,20.0,3
+ORD-11347,2025-12-11,East,Online,Electronics,Wireless headphones,3,79.0,0,237.0,5
+ORD-11348,2025-12-12,North,Online,Electronics,Smart plug,1,19.9,0,19.9,4
+ORD-11349,2025-12-12,South,Online,Home,Wall clock,1,27.4,0,27.4,5
+ORD-11350,2025-12-12,North,Phone,Home,Cotton towel,1,12.5,5,11.88,3
+ORD-11351,2025-12-12,West,Online,Home,Throw pillow,2,21.0,0,42.0,2
+ORD-11352,2025-12-12,South,Online,Electronics,Desk lamp,1,34.5,20,27.6,4
+ORD-11353,2025-12-13,East,Online,Electronics,Wireless headphones,1,79.0,0,79.0,5
+ORD-11354,2025-12-13,East,Online,Electronics,Webcam,2,58.0,10,104.4,4
+ORD-11355,2025-12-13,East,Store,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-11356,2025-12-13,South,Online,Electronics,Smart plug,3,19.9,0,59.7,5
+ORD-11357,2025-12-13,East,Store,Books,Notebook set,1,8.9,0,8.9,4
+ORD-11358,2025-12-13,East,Online,Sports,Water bottle,1,14.9,10,13.41,3
+ORD-11359,2025-12-14,North,Store,Sports,Water bottle,1,14.9,15,12.66,3
+ORD-11360,2025-12-14,South,Online,Electronics,Webcam,1,58.0,0,58.0,4
+ORD-11361,2025-12-14,North,Store,Home,Cotton towel,2,12.5,0,25.0,5
+ORD-11362,2025-12-14,North,Online,Electronics,Wireless headphones,2,79.0,0,158.0,5
+ORD-11363,2025-12-14,West,Online,Electronics,Desk lamp,1,34.5,20,27.6,4
+ORD-11364,2025-12-15,South,Online,Sports,Running belt,1,18.5,15,15.72,3
+ORD-11365,2025-12-15,East,Online,Home,Ceramic mug,3,9.8,0,29.4,3
+ORD-11366,2025-12-15,South,Online,Home,Wall clock,2,27.4,20,43.84,1
+ORD-11367,2025-12-15,South,Online,Books,Cookbook,2,24.0,5,45.6,5
+ORD-11368,2025-12-15,East,Online,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-11369,2025-12-16,West,Online,Sports,Yoga mat,5,25.0,0,125.0,1
+ORD-11370,2025-12-16,North,Online,Electronics,Desk lamp,2,34.5,0,69.0,4
+ORD-11371,2025-12-16,North,Online,Sports,Jump rope,2,11.0,0,22.0,3
+ORD-11372,2025-12-16,North,Online,Sports,Water bottle,1,14.9,15,12.66,1
+ORD-11373,2025-12-16,West,Online,Books,Cookbook,3,24.0,5,68.4,4
+ORD-11374,2025-12-17,South,Online,Home,Throw pillow,4,21.0,0,84.0,5
+ORD-11375,2025-12-17,North,Store,Electronics,Smart plug,1,19.9,10,17.91,4
+ORD-11376,2025-12-17,South,Store,Books,Notebook set,1,8.9,0,8.9,5
+ORD-11377,2025-12-17,North,Store,Home,Throw pillow,1,21.0,5,19.95,5
+ORD-11378,2025-12-18,North,Online,Electronics,Wireless headphones,3,79.0,10,213.3,5
+ORD-11379,2025-12-18,South,Phone,Electronics,Smart plug,1,19.9,15,16.91,4
+ORD-11380,2025-12-18,South,Online,Electronics,Smart plug,1,19.9,0,19.9,1
+ORD-11381,2025-12-18,South,Online,Books,Cookbook,1,24.0,10,21.6,4
+ORD-11382,2025-12-18,,Online,Books,Cookbook,1,24.0,0,24.0,
+ORD-11383,2025-12-18,North,Online,Books,Notebook set,1,8.9,5,8.46,5
+ORD-11384,2025-12-19,North,Online,Home,Cotton towel,1,12.5,5,11.88,4
+ORD-11385,2025-12-19,East,Online,Home,Cotton towel,3,12.5,0,37.5,4
+ORD-11386,2025-12-19,South,Online,Electronics,Smart plug,5,19.9,0,99.5,5
+ORD-11387,2025-12-19,East,Online,Books,Cookbook,2,24.0,0,48.0,3
+ORD-11388,2025-12-19,West,Store,Books,Travel guide,1,17.5,0,17.5,5
+ORD-11389,2025-12-19,East,Online,Home,Wall clock,2,27.4,10,49.32,4
+ORD-11390,2025-12-19,West,Store,Sports,Running belt,2,18.5,20,29.6,4
+ORD-11391,2025-12-20,South,Online,Books,Cookbook,2,24.0,0,48.0,3
+ORD-11392,2025-12-20,North,Store,Home,Wall clock,3,27.4,0,82.2,5
+ORD-11393,2025-12-20,South,Online,Books,Cookbook,2,24.0,20,38.4,1
+ORD-11394,2025-12-20,North,Online,Sports,Water bottle,1,14.9,0,14.9,5
+ORD-11395,2025-12-20,East,Store,Electronics,Wireless headphones,4,79.0,5,300.2,3
+ORD-11396,2025-12-20,West,Online,Home,Cotton towel,1,12.5,0,12.5,1
+ORD-11397,2025-12-20,North,Online,Electronics,Wireless headphones,1,79.0,15,67.15,4
+ORD-11398,2025-12-21,North,Online,Electronics,Webcam,1,58.0,10,52.2,4
+ORD-11399,2025-12-21,East,Online,Electronics,Webcam,1,58.0,0,58.0,3
+ORD-11400,2025-12-21,East,Online,Electronics,Smart plug,2,19.9,0,39.8,
+ORD-11401,2025-12-21,South,Store,Electronics,Webcam,2,58.0,10,104.4,5
+ORD-11402,2025-12-21,North,Online,Electronics,Wireless headphones,1,79.0,10,71.1,4
+ORD-11403,2025-12-22,South,Online,Books,Travel guide,5,17.5,0,87.5,4
+ORD-11404,2025-12-22,South,Online,Electronics,Wireless headphones,4,79.0,0,316.0,4
+ORD-11405,2025-12-22,South,Online,Home,Wall clock,1,27.4,10,24.66,
+ORD-11406,2025-12-22,West,Online,Home,Wall clock,1,27.4,0,27.4,4
+ORD-11407,2025-12-22,East,Store,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-11408,2025-12-23,South,Online,Home,Wall clock,3,27.4,0,82.2,5
+ORD-11409,2025-12-23,North,Phone,Home,Wall clock,1,27.4,0,27.4,4
+ORD-11410,2025-12-23,North,Store,Electronics,Webcam,1,58.0,0,58.0,5
+ORD-11411,2025-12-23,North,Online,Books,Cookbook,1,24.0,0,24.0,4
+ORD-11412,2025-12-23,North,Online,Electronics,Wireless headphones,1,79.0,5,75.05,5
+ORD-11413,2025-12-23,East,Online,Books,Cookbook,1,24.0,0,24.0,3
+ORD-11414,2025-12-24,West,Online,Sports,Yoga mat,4,25.0,10,90.0,4
+ORD-11415,2025-12-24,South,Store,Sports,Yoga mat,3,25.0,0,75.0,4
+ORD-11416,2025-12-24,North,Online,Home,Throw pillow,2,21.0,10,37.8,5
+ORD-11417,2025-12-24,North,Online,Home,Wall clock,1,27.4,0,27.4,5
+ORD-11418,2025-12-24,North,Phone,Electronics,Wireless headphones,3,79.0,0,237.0,3
+ORD-11419,2025-12-25,West,Online,Books,Notebook set,4,8.9,0,35.6,4
+ORD-11420,2025-12-25,North,Online,Electronics,Desk lamp,2,34.5,20,55.2,5
+ORD-11421,2025-12-25,North,Online,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-11422,2025-12-25,East,Online,Electronics,Desk lamp,5,34.5,0,172.5,5
+ORD-11423,2025-12-25,South,Online,Books,Travel guide,1,17.5,10,15.75,5
+ORD-11424,2025-12-25,West,Online,Electronics,Smart plug,2,19.9,5,37.81,
+ORD-11425,2025-12-26,East,Store,Electronics,Wireless headphones,3,79.0,20,189.6,4
+ORD-11426,2025-12-26,South,Online,Sports,Running belt,3,18.5,0,55.5,5
+ORD-11427,2025-12-26,South,Online,Home,Ceramic mug,1,9.8,0,9.8,3
+ORD-11428,2025-12-26,East,Online,Sports,Running belt,1,18.5,0,18.5,4
+ORD-11429,2025-12-26,East,Online,Electronics,Wireless headphones,3,79.0,0,237.0,5
+ORD-11430,2025-12-26,South,Store,Sports,Jump rope,2,11.0,0,22.0,4
+ORD-11431,2025-12-27,North,Store,Books,Travel guide,1,17.5,10,15.75,4
+ORD-11432,2025-12-27,North,Online,Home,Wall clock,1,27.4,0,27.4,5
+ORD-11433,2025-12-27,East,Phone,Books,Cookbook,1,24.0,0,24.0,4
+ORD-11434,2025-12-27,North,Online,Electronics,Wireless headphones,2,79.0,0,158.0,4
+ORD-11435,2025-12-27,South,Store,Electronics,Desk lamp,3,34.5,15,87.97,5
+ORD-11436,2025-12-27,North,Online,Books,Travel guide,5,17.5,15,74.38,4
+ORD-11437,2025-12-27,North,Store,Home,Throw pillow,1,21.0,10,18.9,3
+ORD-11438,2025-12-28,East,Online,Home,Ceramic mug,1,9.8,5,9.31,5
+ORD-11439,2025-12-28,North,Online,Sports,Jump rope,1,11.0,20,8.8,3
+ORD-11440,2025-12-28,North,Online,Home,Ceramic mug,1,9.8,0,9.8,4
+ORD-11441,2025-12-28,North,Phone,Electronics,Desk lamp,2,34.5,5,65.55,
+ORD-11442,2025-12-28,South,Online,Home,Wall clock,2,27.4,10,49.32,4
+ORD-11443,2025-12-28,South,Store,Home,Throw pillow,5,21.0,0,105.0,3
+ORD-11444,2025-12-29,East,Store,Electronics,Webcam,4,58.0,0,232.0,4
+ORD-11445,2025-12-29,South,Store,Books,Notebook set,1,8.9,0,8.9,2
+ORD-11446,2025-12-29,East,Store,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-11447,2025-12-29,East,Store,Books,Notebook set,3,8.9,0,26.7,4
+ORD-11448,2025-12-29,North,Online,Electronics,Smart plug,1,19.9,0,19.9,2
+ORD-11449,2025-12-29,East,Online,Home,Wall clock,2,27.4,0,54.8,4
+ORD-11450,2025-12-30,South,Online,Electronics,Desk lamp,2,34.5,20,55.2,3
+ORD-11451,2025-12-30,,Online,Books,Travel guide,1,17.5,15,14.88,4
+ORD-11452,2025-12-30,North,Phone,Sports,Jump rope,3,11.0,0,33.0,4
+ORD-11453,2025-12-30,North,Online,Electronics,Desk lamp,2,34.5,10,62.1,4
+ORD-11454,2025-12-30,North,Online,Books,Cookbook,1,24.0,20,19.2,5
+ORD-11455,2025-12-30,North,Store,Electronics,Smart plug,2,19.9,0,39.8,5
+ORD-11456,2025-12-31,North,Store,Sports,Yoga mat,1,25.0,0,25.0,2
+ORD-11457,2025-12-31,West,Online,Home,Wall clock,1,27.4,0,27.4,5
+ORD-11458,2025-12-31,North,Online,Electronics,Wireless headphones,1,79.0,0,79.0,4
+ORD-11459,2025-12-31,North,Online,Electronics,Webcam,2,58.0,15,98.6,4
+ORD-11460,2025-12-31,South,Online,Electronics,Desk lamp,5,34.5,0,172.5,4
+ORD-11461,2025-12-31,South,Online,Electronics,Desk lamp,1,34.5,0,34.5,5

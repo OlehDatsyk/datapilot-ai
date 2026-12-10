@@ -1,0 +1,74 @@
+# Local / self-hosted stack: PostgreSQL and the app (API + web UI + embedded worker on one port).
+#   docker compose up --build            -> http://localhost:8098
+#   EMBEDDED_WORKER=false docker compose --profile worker up --build   -> imports run in a dedicated worker
+# Secrets come from .env (copy .env.example; the Start App scripts generate one for you).
+# `docker compose down` keeps all data; `docker compose down -v` deletes the database and uploaded files.
+name: datapilot-ai
+
+x-app-env: &app-env
+  APP_ENV: production
+  DATABASE_URL: postgresql+psycopg://datapilot:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env (see .env.example)}@db:5432/datapilot
+  JWT_SECRET_KEY: ${JWT_SECRET_KEY:?Set JWT_SECRET_KEY in .env (see .env.example)}
+  # Paths inside the container; a persistent volume is mounted at /data.
+  STORAGE_DIR: /data/storage
+  WORK_DIR: /tmp/datapilot
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: datapilot
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env (see .env.example)}
+      POSTGRES_DB: datapilot
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U datapilot -d datapilot"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      <<: *app-env
+      FRONTEND_URL: http://localhost:${DP_PORT:-8098}
+      BACKEND_URL: http://localhost:${DP_PORT:-8098}
+      # Plain http on localhost: allow the refresh cookie without the Secure flag.
+      COOKIE_SECURE: "false"
+      EMBEDDED_WORKER: ${EMBEDDED_WORKER:-true}
+    volumes:
+      - files:/data
+    ports:
+      - "127.0.0.1:${DP_PORT:-8098}:8000"
+
+  worker:
+    profiles: ["worker"]
+    build: .
+    restart: unless-stopped
+    command: ["/app/start.sh", "worker"]
+    depends_on:
+      app:
+        condition: service_healthy # the app applies the migrations
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      <<: *app-env
+      SKIP_MIGRATIONS: "true"
+    volumes:
+      - files:/data
+    healthcheck:
+      disable: true # no web server in this container
+
+volumes:
+  pgdata:
+  files:

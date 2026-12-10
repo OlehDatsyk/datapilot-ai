@@ -1,0 +1,54 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/coverage/
+*.tsbuildinfo
+
+# Uploaded datasets, generated exports and reports - never commit anyone's data.
+# The only data file in this repository is the synthetic sample.
+/data/
+backend/data/
+uploads/
+exports/
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.ndjson
+*.jsonl
+*.pdf
+!backend/app/samples/sample_orders.csv
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
