@@ -40,7 +40,7 @@ dev = [
   "ruff>=0.14,<1",
   "bandit>=1.8,<2",
   "pip-audit>=2.7,<3",
-  "pypdf>=5,<7",
+  "pypdf>=7.2,<8",
 ]
 
 [tool.setuptools.packages.find]
