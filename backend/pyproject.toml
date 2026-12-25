@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "datapilot-ai"
-version = "1.0.0"
+version = "1.0.1"
 description = "DataPilot AI - AI-assisted data analytics platform (FastAPI backend)"
 license = "MIT"
 requires-python = ">=3.12"

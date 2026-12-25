@@ -6,7 +6,7 @@ rows by a fixed analysis engine, never written by a language model.
 
 ![CI](https://github.com/OlehDatsyk/datapilot-ai/actions/workflows/ci.yml/badge.svg)
 
-> **Status: v1.0.0, a tested portfolio/MVP project.** The AI providers have only been tested with simulated
+> **Status: v1.0.1, a tested portfolio/MVP project.** The AI providers have only been tested with simulated
 > responses, and no public deployment exists yet. [PROJECT_REVIEW.md](PROJECT_REVIEW.md) lists what was
 > tested, what the audit found and the known limitations.
 
